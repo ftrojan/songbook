@@ -809,24 +809,50 @@
   },
   "kdyz_jsem_ja_byl_tenkrat_kluk": {
     "title": "Když jsem já byl tenkrát kluk",
-    "input_file": "svatba/kdyz_jsem_ja_byl_tenkrat_kluk.txt"
+    "input_file": "svatba/kdyz_jsem_ja_byl_tenkrat_kluk.txt",
+    "composer": "Charles Aznavour, Georges Garvarentz (Hier encore, 1964)",
+    "lyricist": "Zdeněk Borovec (Czech text)",
+    "year_first_published": 1964,
+    "eu_public_domain_year": 2089,
+    "info": "Gott's 1971 version of Aznavour's 'Hier encore' (1964); PD driven by Aznavour (†2018 → 2089); Garvarentz †1993 → 2064, Borovec †2001 → 2072"
   },
   "divka_ze_severu": {
     "title": "Dívka ze severu",
-    "input_file": "svatba/divka_ze_severu.txt"
+    "input_file": "svatba/divka_ze_severu.txt",
+    "composer": "Bob Dylan (Girl from the North Country, 1963)",
+    "lyricist": "Robert Křesťan (Czech text)",
+    "year_first_published": 2007,
+    "eu_public_domain_year": null,
+    "info": "Křesťan's Czech text on Dylan's Girl from the North Country (1963, The Freewheelin'); on album Dylanovky (2007); Dylan and Křesťan alive → PD omitted"
   },
   "jeste_jedno_kafe": {
     "title": "Ještě jedno kafe",
     "input_file": "svatba/jeste_jedno_kafe.txt",
-    "split_lines": [40]
+    "split_lines": [40],
+    "composer": "Bob Dylan (One More Cup of Coffee, 1976)",
+    "lyricist": "Robert Křesťan (Czech text)",
+    "year_first_published": 1991,
+    "eu_public_domain_year": null,
+    "info": "Křesťan's Czech text on Dylan's One More Cup of Coffee (Valley Below, 1976); first on debut album Robert Křesťan a Druhá tráva (1991); Dylan and Křesťan alive → PD omitted"
   },
   "stand_by_me": {
     "title": "Stand By Me",
-    "input_file": "svatba/stand_by_me.txt"
+    "input_file": "svatba/stand_by_me.txt",
+    "composer": "Ben E. King, Jerry Leiber, Mike Stoller",
+    "lyricist": "Ben E. King, Jerry Leiber, Mike Stoller",
+    "year_first_published": 1961,
+    "eu_public_domain_year": null,
+    "info": "PD driven by Stoller (alive); King †2015 → 2086, Leiber †2011 → 2082"
   },
   "na_nebi_sviti": {
     "title": "Na nebi svítí",
-    "input_file": "svatba/na_nebi_sviti.txt"
+    "input_file": "svatba/na_nebi_sviti.txt",
+    "composer": "Charles Brown, Gene Redd (Please Come Home for Christmas, 1960)",
+    "lyricist": "Charles Brown, Gene Redd (English), Czech text unverified",
+    "singer": "Dan Bárta",
+    "year_first_published": 1960,
+    "eu_public_domain_year": null,
+    "info": "Czech version of Brown's Christmas blues 'Please Come Home for Christmas' (1960), sung by Dan Bárta; Czech text author unverified (likely Bárta, alive); Brown †1999 → 2070"
   },
   "bridge": {
     "title": "Bridge Over Troubled Water",
