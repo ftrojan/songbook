@@ -1133,26 +1133,50 @@
   },
   "louda_se": {
     "title": "Loudá se půlměsíc",
-    "input_file": "orion/louda_se.txt"
+    "input_file": "orion/louda_se.txt",
+    "composer": "Jean Gaston Renard (Un ange est venu / Losing You)",
+    "lyricist": "Jiří Štaidl, Rostislav Černý (Czech text), Carl Sigman (English)",
+    "year_first_published": 1965,
+    "eu_public_domain_year": null,
+    "info": "Kubišová's first hit (rec. Jan 1965), Czech version of Brenda Lee's Losing You (1963); Renard and Černý alive → PD omitted; Štaidl †2020 → 2091 for his text"
   },
   "jirina": {
     "title": "Jirina",
     "input_file": "jazz/jirina.txt",
     "bpm": 180,
     "source": "https://www.petrvacl.cz/zpevnik/ps.php?id=1407&ak=1&tn=Db",
-    "info": "Original Indigo"
+    "composer": "Ben Bernie, Maceo Pinkard (Sweet Georgia Brown, 1925)",
+    "lyricist": "Kenneth Casey (English), Czech text unverified",
+    "year_first_published": 1925,
+    "eu_public_domain_year": null,
+    "info": "Czech text 'Jó Jiřina' on Sweet Georgia Brown changes (original per Petr Václ: 'Original Indigo'); melody PD via Casey †1965 → 2036; Czech text author unknown → omitted"
   },
   "saskove": {
     "title": "Šaškové počmáraní",
-    "input_file": "orion/saskove.txt"
+    "input_file": "orion/saskove.txt",
+    "composer": "Petr Hapka",
+    "lyricist": "Michal Horáček",
+    "year_first_published": 1987,
+    "eu_public_domain_year": null,
+    "info": "From Bolek Polívka's TV show Manéž (from 1987); Hapka †2014 → 2085; Horáček alive → omitted"
   },
   "brasil": {
     "title": "Aquarela do Brasil",
-    "input_file": "jazz/brasil.txt"
+    "input_file": "jazz/brasil.txt",
+    "composer": "Ary Barroso",
+    "lyricist": "Ary Barroso",
+    "year_first_published": 1939,
+    "eu_public_domain_year": 2035,
+    "info": "Instrumental file; Barroso †1964 → 2035"
   },
   "i_thought_about_you": {
     "title": "I Thought About You",
     "input_file": "jazz/i_thought_about_you.txt",
+    "composer": "Jimmy Van Heusen",
+    "lyricist": "Johnny Mercer",
+    "year_first_published": 1939,
+    "eu_public_domain_year": 2061,
+    "info": "PD driven by Van Heusen (†1990 → 2061); Mercer †1976 → 2047"
     "bpm": 105
   },
   "tak_abyste_to_vedela": {
