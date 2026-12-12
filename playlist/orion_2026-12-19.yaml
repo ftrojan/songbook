@@ -1,12 +1,12 @@
 title: Orion 2026-12-19
 subtitle: Domov pro seniory Senlife Tmaň, od 15:00
 songs:
-  - name: motyl
-    key: G#,B
-    note: Petr + Martina
   - name: sedavam
     key: B
     note: Zpěv Martina
+  - name: motyl
+    key: G#,B
+    note: Petr + Martina
   - name: klobouk_ve_krovi
     key: C
     note: PR

@@ -188,26 +188,46 @@
   "blues_na_cestu_posledni": {
     "title": "Blues na cestu poslední",
     "input_file": "orion/blues_na_cestu_posledni.txt",
-    "bpm": 183
+    "bpm": 183,
+    "composer": "Jiří Suchý",
+    "lyricist": "Jiří Suchý",
+    "year_first_published": 1964,
+    "eu_public_domain_year": null
   },
   "je_po_desti": {
     "title": "Je po dešti",
     "input_file": "orion/je_po_desti.txt",
-    "bpm": 140
+    "bpm": 140,
+    "composer": "Bedřich Nikodém",
+    "lyricist": "Vladimír Dvořák",
+    "year_first_published": 1962,
+    "eu_public_domain_year": 2078
   },
   "blueberry_hill": {
     "title": "Blueberry Hill",
     "input_file": "jazz/blueberry_hill.txt",
     "bpm": 85,
-    "split_lines": [42]
+    "split_lines": [42],
+    "composer": "Vincent Rose",
+    "lyricist": "Al Lewis, Larry Stock",
+    "year_first_published": 1940,
+    "eu_public_domain_year": 2055
   },
   "wonderful_world": {
     "title": "Wonderful World",
-    "input_file": "jazz/wonderful_world.txt"
+    "input_file": "jazz/wonderful_world.txt",
+    "composer": "Bob Thiele, George David Weiss",
+    "lyricist": "Bob Thiele, George David Weiss",
+    "year_first_published": 1967,
+    "eu_public_domain_year": 2081
   },
   "boty_proti_lasce": {
     "title": "Boty proti lásce",
-    "input_file": "orion/boty_proti_lasce.txt"
+    "input_file": "orion/boty_proti_lasce.txt",
+    "composer": "Lee Hazlewood",
+    "lyricist": "Eduard Krečmar",
+    "year_first_published": 1966,
+    "eu_public_domain_year": 2087
   },
   "summertime": {
     "title": "Summertime",
