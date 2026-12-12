@@ -278,28 +278,48 @@
     "title": "Raindrops",
     "input_file": "jazz/raindrops.txt",
     "split_lines": [37],
-    "bpm": 112
+    "bpm": 112,
+    "composer": "Burt Bacharach",
+    "lyricist": "Hal David",
+    "year_first_published": 1969,
+    "eu_public_domain_year": 2094
   },
   "mack_the_knife": {
     "title": "Mack the Knife",
     "input_file": "jazz/mack_the_knife.txt",
-    "split_lines": [43]
+    "split_lines": [43],
+    "composer": "Kurt Weill",
+    "lyricist": "Bertolt Brecht, Marc Blitzstein",
+    "year_first_published": 1928,
+    "eu_public_domain_year": 2036
   },
   "you_dont_know_me": {
     "title": "You Don't Know Me",
     "input_file": "jazz/you_dont_know_me.txt",
-    "split_lines": [41]
+    "split_lines": [41],
+    "composer": "Eddy Arnold",
+    "lyricist": "Cindy Walker",
+    "year_first_published": 1955,
+    "eu_public_domain_year": 2077
   },
   "black_coffee": {
     "title": "Black Coffee",
     "input_file": "jazz/black_coffee.txt",
-    "split_lines": []
+    "split_lines": [],
+    "composer": "Sonny Burke",
+    "lyricist": "Paul Francis Webster",
+    "year_first_published": 1948,
+    "eu_public_domain_year": 2055
   },
   "quando": {
     "title": "Quando Quando Quando",
     "input_file": "jazz/quando_quando_quando.txt",
     "split_lines": [],
-    "bpm": 90
+    "bpm": 90,
+    "composer": "Tony Renis",
+    "lyricist": "Ervin Drake, Alberto Testa",
+    "year_first_published": 1962,
+    "eu_public_domain_year": 2086
   },
   "divka_k_rytmu_zrozena": {
     "title": "Dívka k rytmu zrozená",
