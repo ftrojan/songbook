@@ -901,23 +901,48 @@
   },
   "par_havranich_copanku": {
     "title": "Pár havraních copánků",
-    "input_file": "svatba/par_havranich_copanku.txt"
+    "input_file": "svatba/par_havranich_copanku.txt",
+    "composer": "George R. Poulton (Aura Lea, 1861)",
+    "lyricist": "Zbyněk Vavřín (Czech text)",
+    "year_first_published": 1861,
+    "eu_public_domain_year": 2072,
+    "info": "Melody = Aura Lea (Poulton/Fosdick, 1861, PD); Czech text by Vavřín for Gott (recorded Jan 1964); Vavřín †2001 → 2072; Elvis's Love Me Tender (1956, credited Presley/Matson, actually Darby) has separate US rights not relevant to this Czech text"
   },
   "ja_budu_chodit_po_spickach": {
     "title": "Já budu chodit po špičkách",
-    "input_file": "svatba/ja_budu_chodit_po_spickach.txt"
+    "input_file": "svatba/ja_budu_chodit_po_spickach.txt",
+    "composer": "Petr Novák",
+    "lyricist": "Ivo Plicka",
+    "year_first_published": 1965,
+    "eu_public_domain_year": null,
+    "info": "George and Beatovens basement recording 1965 (radio Houpačka hit), Supraphon single with Flamengo 1967; Novák †1997 → 2068; Plicka alive"
   },
   "perfect_day": {
     "title": "Perfect day",
-    "input_file": "svatba/perfect_day.txt"
+    "input_file": "svatba/perfect_day.txt",
+    "composer": "Lou Reed",
+    "lyricist": "Lou Reed",
+    "year_first_published": 1972,
+    "eu_public_domain_year": 2084,
+    "info": "Lou Reed †2013 → 2084; album Transformer (1972, Bowie/Ronson production — recording rights separate)"
   },
   "sbohem_galanecko": {
     "title": "Sbohem galánečko",
-    "input_file": "svatba/sbohem_galanecko.txt"
+    "input_file": "svatba/sbohem_galanecko.txt",
+    "composer": "Vlasta Redl",
+    "lyricist": "Vlasta Redl",
+    "year_first_published": 1989,
+    "eu_public_domain_year": null,
+    "info": "Not a folk song despite sounding like one — Redl wrote it (originally for AG Flek, then Fleret); Fleret EP 1989, Redl's Staré pecky 1992; Redl alive"
   },
   "sbohem_lasko": {
     "title": "Sbohem lásko",
-    "input_file": "svatba/sbohem_lasko.txt"
+    "input_file": "svatba/sbohem_lasko.txt",
+    "composer": "Hugues Aufray",
+    "lyricist": "Ivo Fischer (Czech text)",
+    "year_first_published": 1967,
+    "eu_public_domain_year": null,
+    "info": "Czech version of Aufray's 'Laisse-moi petite fille' (1965?), sung by Waldemar Matuška (1967); Aufray alive; Fischer †1990 → 2061 for his text"
   },
   "ruze_z_texasu": {
     "title": "Růže Z Texasu",
