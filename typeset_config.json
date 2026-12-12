@@ -618,26 +618,50 @@
   "sklipek": {
     "title": "Sklípek",
     "input_file": "orion/sklipek.txt",
-    "bpm": 147
+    "bpm": 147,
+    "composer": "Ladislav Štaidl, Antonín Gondolán",
+    "lyricist": "Eduard Krečmar",
+    "year_first_published": 1967,
+    "eu_public_domain_year": 2078,
+    "info": "Hit of Yvonne Přenosilová (1967); PD driven by Gondolán (†2017 → 2078); Krečmar †2017 → 2078, Štaidl alive"
   },
   "lampa": {
     "title": "Lampa",
     "input_file": "orion/lampa.txt",
-    "split_lines": [36]
+    "split_lines": [36],
+    "composer": "Bohuslav Ondráček",
+    "lyricist": "Pavel Vrba",
+    "year_first_published": 1970,
+    "eu_public_domain_year": null,
+    "info": "Marta Kubišová song from album Songy a navečky (1969/1970); both authors alive"
   },
   "vsichni_tancovat_jdou": {
     "title": "Všichni tancovat jdou",
     "input_file": "jazz/vsichni_tancovat_jdou.txt",
-    "bpm": 112
+    "bpm": 112,
+    "composer": "Duke Ellington",
+    "lyricist": "Bob Russell (English), Pavel Vrba? (Czech text)",
+    "year_first_published": 1942,
+    "eu_public_domain_year": null,
+    "info": "Czech version of Ellington's 'Don't Get Around Much Anymore' (music 1940, Bob Russell lyrics 1942); Czech text author unverified; Ellington †1974 → 2045, Russell †1992 → 2063"
   },
   "karlovi_75": {
     "title": "Karlovi 75",
-    "input_file": "mix/karlovi_75.txt"
+    "input_file": "mix/karlovi_75.txt",
+    "composer": null,
+    "lyricist": null,
+    "year_first_published": null,
+    "info": "Homemade 75th birthday song for Karel (band's own lyrics on borrowed chords, mentions Harrachov/Waltr engines); no commercial authorship"
   },
   "slunecni_hrob": {
     "title": "Sluneční hrob",
     "input_file": "mix/slunecni_hrob.txt",
-    "split_lines": [43]
+    "split_lines": [43],
+    "composer": "Vladimír Mišík",
+    "lyricist": "Jiří Smetana",
+    "year_first_published": 1969,
+    "eu_public_domain_year": 2087,
+    "info": "Blue Effect / Vladimír Mišík (Sunny Grave, 1968; single 'Slunečný hrob/I've Got My Mojo Working' 1969, LP Meditace 1970); dedicated in memoriam to Jan Palach; Mišík alive; Smetana †2016 → 2087"
   },
   "karvina": {
     "title": "Karviná",
