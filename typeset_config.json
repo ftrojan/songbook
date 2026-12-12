@@ -946,23 +946,48 @@
   },
   "ruze_z_texasu": {
     "title": "Růže Z Texasu",
-    "input_file": "svatba/ruze_z_texasu.txt"
+    "input_file": "svatba/ruze_z_texasu.txt",
+    "composer": "Traditional (The Yellow Rose of Texas, cca 1858)",
+    "lyricist": "Ivo Fischer (Czech text)",
+    "year_first_published": 1965,
+    "eu_public_domain_year": 2061,
+    "info": "Czech version of the 19th-century American ballad The Yellow Rose of Texas (melody PD); Fischer's text for Matuška (1965); PD driven by Fischer (†1990 → 2061)"
   },
   "yesterday": {
     "title": "Yesterday",
-    "input_file": "svatba/yesterday.txt"
+    "input_file": "svatba/yesterday.txt",
+    "composer": "Paul McCartney, John Lennon",
+    "lyricist": "Paul McCartney, John Lennon",
+    "year_first_published": 1965,
+    "eu_public_domain_year": null,
+    "info": "Beatles, album Help! (1965); McCartney alive → PD omitted (Lennon †1980 → 2051)"
   },
   "mezi_horami": {
     "title": "Mezi horami",
-    "input_file": "svatba/mezi_horami.txt"
+    "input_file": "svatba/mezi_horami.txt",
+    "composer": "Traditional",
+    "lyricist": "Traditional",
+    "year_first_published": null,
+    "eu_public_domain_year": null,
+    "info": "Slovak/Moravian folk murder ballad ('zabili Janka'); known via Čechomor's Mezi horami (1996) and film Rok ďábla (2002)"
   },
   "tota_helpa": {
     "title": "Tota Heľpa",
-    "input_file": "svatba/tota_helpa.txt"
+    "input_file": "svatba/tota_helpa.txt",
+    "composer": "Traditional",
+    "lyricist": "Traditional",
+    "year_first_published": null,
+    "eu_public_domain_year": null,
+    "info": "Slovak folk song from Heľpa (Horehronie region)"
   },
   "pada_pada_rosenka": {
     "title": "Padá padá rosenka",
-    "input_file": "svatba/pada_pada_rosenka.txt"
+    "input_file": "svatba/pada_pada_rosenka.txt",
+    "composer": "Traditional",
+    "lyricist": "Traditional",
+    "year_first_published": null,
+    "eu_public_domain_year": null,
+    "info": "Slovak/Moravian folk song ('Ej, padá, padá rosenka'); also known via Blue Effect's rock version Ej, padá, padá rosenka (Svitanie, 1977)"
   },
   "mas_chut_majoranky": {
     "title": "Máš chuť majoránky",
