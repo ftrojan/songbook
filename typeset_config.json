@@ -3,28 +3,40 @@
     "title": "All Of Me",
     "input_file": "jazz/all_of_me.txt",
     "split_lines": [],
-    "bpm": 140
+    "bpm": 140,
+    "composer": "Gerald Marks",
+    "lyricist": "Seymour Simons",
+    "year_first_published": 1931
   },
   "rytmus_v_patach": {
     "title": "Rytmus v patách",
     "input_file": "mix/rytmus_v_patach.txt",
     "split_lines": [36],
-    "bpm": 118
+    "bpm": 118,
+    "composer": "Emil Ludvík",
+    "lyricist": "Jaroslav Moravec"
   },
   "pochod_svatych": {
     "title": "Pochod svatých",
     "input_file": "orion/pochod_svatych.txt",
-    "bpm": 103
+    "bpm": 103,
+    "composer": "Traditional",
+    "year_first_published": 1927
   },
   "kdyz_svati_pochoduji": {
     "title": "Když svatí pochodují",
     "input_file": "svatba/kdyz_svati_pochoduji.txt",
-    "bpm": 145
+    "bpm": 145,
+    "composer": "Traditional",
+    "year_first_published": 1927
   },
   "hvezdy_nad_brnem": {
     "title": "Hvězdy nad Brnem",
     "input_file": "mix/hvezdy_nad_brnem.txt",
-    "bpm": 160
+    "bpm": 160,
+    "composer": "Gustav Brom",
+    "lyricist": "Josef Kainar",
+    "year_first_published": 1955
   },
   "starej_pan": {
     "title": "Starej pán",
@@ -269,7 +281,9 @@
   "watermelon_man": {
     "title": "Watermelon Man",
     "input_file": "jazz/watermelon_man.txt",
-    "bpm": 113
+    "bpm": 113,
+    "composer": "Herbie Hancock",
+    "year_first_published": 1962
   },
   "softly": {
     "title": "Softly as in a morning sunrise",
