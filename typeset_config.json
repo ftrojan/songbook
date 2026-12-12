@@ -1039,25 +1039,50 @@
   "cesta_muze_byt_cil": {
     "title": "I Cesta Může Být Cíl",
     "input_file": "svatba/cesta_muze_byt_cil.txt",
-    "bpm": 95
+    "bpm": 95,
+    "composer": "Oldřich Janota",
+    "lyricist": "Oldřich Janota",
+    "year_first_published": 1995,
+    "eu_public_domain_year": null,
+    "info": "Mňága & Žďorp's cover of Janota's 'Zrychlený vlak' (written as reaction to Anticharta signing; on Mňága's Ryzí zlato 1995); Janota †2024 → 2095; Fiala alive"
   },
   "vlakem_na_kolin": {
     "title": "Vlakem Na Kolín",
-    "input_file": "svatba/vlakem_na_kolin.txt"
+    "input_file": "svatba/vlakem_na_kolin.txt",
+    "composer": "Martin Kraus",
+    "lyricist": "Zdeněk Vřešťál",
+    "year_first_published": 1987,
+    "eu_public_domain_year": null,
+    "info": "Krausberry classic, first on EP Camp (1987); text by Vřešťál (Nerez); both alive"
   },
   "memphis_blues_again": {
     "title": "Memphis Blues Again",
-    "input_file": "svatba/memphis_blues_again.txt"
+    "input_file": "svatba/memphis_blues_again.txt",
+    "composer": "Bob Dylan",
+    "lyricist": "Bob Dylan",
+    "year_first_published": 1966,
+    "eu_public_domain_year": null,
+    "info": "'Stuck Inside of Mobile with the Memphis Blues Again', album Blonde on Blonde (1966); Dylan alive → PD omitted"
   },
   "tresne_zraly": {
     "title": "Jó třešně zrály",
     "input_file": "svatba/tresne_zraly.txt",
-    "bpm": 143
+    "bpm": 143,
+    "composer": "Bobby Darin (Jailer, Bring Me Water, 1961)",
+    "lyricist": "Ivo Fischer (Czech text)",
+    "year_first_published": 1964,
+    "eu_public_domain_year": 2061,
+    "info": "Czech version of Darin's 'Jailer, Bring Me Water' (1961), brought by conductor Vobruba; Fischer's cowboy text for Matuška (1964); PD driven by Fischer (†1990 → 2061); Darin †1973 → 2044"
   },
   "ved_me_dal_cesto_ma": {
     "title": "Veď Mě Dál Cesto Má",
     "input_file": "svatba/ved_me_dal_cesto_ma.txt",
-    "bpm": 180
+    "bpm": 180,
+    "composer": "John Denver, Bill Danoff, Taffy Nivert",
+    "lyricist": "Pavel Bobek? (Czech text)",
+    "year_first_published": 1971,
+    "eu_public_domain_year": null,
+    "info": "Czech version of 'Take Me Home, Country Roads' (1971); Bobek's version classic; Czech text authorship unverified (likely Bobek, †2024 → would-be 2095); Denver †1997 → 2068"
   },
   "caravan": {
     "title": "Caravan",
