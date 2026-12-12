@@ -372,28 +372,48 @@
     "title": "Fly me to the moon",
     "input_file": "jazz/fly_me_to_the_moon.txt",
     "split_lines": [],
-    "bpm": 144
+    "bpm": 144,
+    "composer": "Bart Howard",
+    "lyricist": "Bart Howard",
+    "year_first_published": 1954,
+    "eu_public_domain_year": 2075
   },
   "it_dont_mean_a_thing": {
     "title": "It don't mean a thing",
     "input_file": "jazz/it_dont_mean_a_thing.txt",
-    "split_lines": [39]
+    "split_lines": [39],
+    "composer": "Duke Ellington",
+    "lyricist": "Irving Mills",
+    "year_first_published": 1932,
+    "eu_public_domain_year": 2056
   },
   "wave": {
     "title": "Wave",
     "input_file": "jazz/wave.txt",
-    "split_lines": [38]
+    "split_lines": [38],
+    "composer": "Antônio Carlos Jobim",
+    "lyricist": "Antônio Carlos Jobim",
+    "year_first_published": 1967,
+    "eu_public_domain_year": 2065
   },
   "night_and_day": {
     "title": "Night and Day",
     "input_file": "jazz/night_and_day.txt",
-    "split_lines": []
+    "split_lines": [],
+    "composer": "Cole Porter",
+    "lyricist": "Cole Porter",
+    "year_first_published": 1932,
+    "eu_public_domain_year": 2035
   },
   "ipanema": {
     "title": "The Girl From Ipanema",
     "input_file": "jazz/ipanema.txt",
     "split_lines": [41],
-    "bpm": 109
+    "bpm": 109,
+    "composer": "Antônio Carlos Jobim",
+    "lyricist": "Vinícius de Moraes",
+    "year_first_published": 1963,
+    "eu_public_domain_year": 2051
   },
   "jednou_mi_fotr_povida": {
     "title": "Jednou mi fotr povídá",
