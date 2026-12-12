@@ -214,6 +214,7 @@
     "split_lines": [42],
     "composer": "Vincent Rose",
     "lyricist": "Al Lewis, Larry Stock",
+    "singer": "Fats Domino",
     "year_first_published": 1940,
     "eu_public_domain_year": 2055
   },
@@ -248,6 +249,7 @@
     "bpm": 88,
     "composer": "Joseph Kosma",
     "lyricist": "Jacques Prévert, Johnny Mercer",
+    "singer": "Eric Clapton",
     "year_first_published": 1945,
     "eu_public_domain_year": 2048
   },
@@ -275,6 +277,7 @@
     "split_lines": [39],
     "composer": "Jerry Herman",
     "lyricist": "Jerry Herman",
+    "singer": "Bobby Darin",
     "year_first_published": 1964,
     "eu_public_domain_year": 2090
   },
@@ -314,6 +317,7 @@
     "split_lines": [],
     "composer": "Sonny Burke",
     "lyricist": "Paul Francis Webster",
+    "singer": "Ella Fitzgerald",
     "year_first_published": 1948,
     "eu_public_domain_year": 2055
   },
@@ -410,6 +414,7 @@
     "split_lines": [],
     "composer": "Cole Porter",
     "lyricist": "Cole Porter",
+    "singer": "Rod Stewart",
     "year_first_published": 1932,
     "eu_public_domain_year": 2035
   },
@@ -420,6 +425,7 @@
     "bpm": 109,
     "composer": "Antônio Carlos Jobim",
     "lyricist": "Vinícius de Moraes",
+    "singer": "Astrud Gilberto",
     "year_first_published": 1963,
     "eu_public_domain_year": 2051
   },
@@ -796,6 +802,7 @@
     "input_file": "svatba/wine_and_roses.txt",
     "composer": "Henry Mancini",
     "lyricist": "Johnny Mercer",
+    "singer": "Jan Smigmator",
     "year_first_published": 1962,
     "eu_public_domain_year": 2065,
     "info": "From film Days of Wine and Roses (1962); PD driven by Mancini (†1994 → 2065); Mercer †1976 → 2047"
