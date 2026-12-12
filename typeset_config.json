@@ -6,7 +6,8 @@
     "bpm": 140,
     "composer": "Gerald Marks",
     "lyricist": "Seymour Simons",
-    "year_first_published": 1931
+    "year_first_published": 1931,
+    "eu_public_domain_year": 2077
   },
   "rytmus_v_patach": {
     "title": "Rytmus v patách",
@@ -14,21 +15,24 @@
     "split_lines": [36],
     "bpm": 118,
     "composer": "Emil Ludvík",
-    "lyricist": "Jaroslav Moravec"
+    "lyricist": "Jaroslav Moravec",
+    "eu_public_domain_year": 2078
   },
   "pochod_svatych": {
     "title": "Pochod svatých",
     "input_file": "orion/pochod_svatych.txt",
     "bpm": 103,
     "composer": "Traditional",
-    "year_first_published": 1927
+    "year_first_published": 1927,
+    "eu_public_domain_year": null
   },
   "kdyz_svati_pochoduji": {
     "title": "Když svatí pochodují",
     "input_file": "svatba/kdyz_svati_pochoduji.txt",
     "bpm": 145,
     "composer": "Traditional",
-    "year_first_published": 1927
+    "year_first_published": 1927,
+    "eu_public_domain_year": null
   },
   "hvezdy_nad_brnem": {
     "title": "Hvězdy nad Brnem",
@@ -36,7 +40,8 @@
     "bpm": 160,
     "composer": "Gustav Brom",
     "lyricist": "Josef Kainar",
-    "year_first_published": 1955
+    "year_first_published": 1955,
+    "eu_public_domain_year": 2076
   },
   "starej_pan": {
     "title": "Starej pán",
