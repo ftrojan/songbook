@@ -269,6 +269,7 @@
     "split_lines": [43],
     "composer": "Fabian Andre, Wilbur Schwandt",
     "lyricist": "Gus Kahn",
+    "singer": "Michael Buble",
     "year_first_published": 1931,
     "eu_public_domain_year": 2069
   },
@@ -299,6 +300,7 @@
     "bpm": 112,
     "composer": "Burt Bacharach",
     "lyricist": "Hal David",
+    "singer": "B.J. Thomas",
     "year_first_published": 1969,
     "eu_public_domain_year": 2094
   },
@@ -450,6 +452,7 @@
     "split_lines": [],
     "composer": "Ivan Hlas",
     "lyricist": "Ivan Hlas",
+    "singer": "Ivan Hlas",
     "year_first_published": 1992,
     "eu_public_domain_year": null
   },
@@ -459,6 +462,7 @@
     "split_lines": [],
     "composer": "Jaro Filip",
     "lyricist": "Milan Lasica",
+    "singer": "Hana Hegerova",
     "year_first_published": 1982,
     "eu_public_domain_year": 2090
   },
@@ -486,6 +490,7 @@
     "bpm": 120,
     "composer": "Bronislau Kaper",
     "lyricist": "Ned Washington",
+    "singer": "Ella Fitzgerald",
     "year_first_published": 1947,
     "eu_public_domain_year": 2054
   },
@@ -512,6 +517,7 @@
     "input_file": "jazz/softly.txt",
     "composer": "Sigmund Romberg",
     "lyricist": "Oscar Hammerstein II",
+    "singer": "Bobby Darrin",
     "year_first_published": 1928,
     "eu_public_domain_year": 2031
   },
@@ -531,7 +537,7 @@
     "bpm": 95,
     "composer": "Johnny Mandel",
     "lyricist": "Paul Francis Webster",
-    "singer": "Frank Sinatra",
+    "singer": "Nancy Sinatra",
     "year_first_published": 1965,
     "eu_public_domain_year":  2091
   },
@@ -584,6 +590,7 @@
     "input_file": "mix/mackie_messer.txt",
     "composer": "Kurt Weill",
     "lyricist": "Jiří Suchý",
+    "singer": "Miloš Kopecký",
     "year_first_published": 1928,
     "eu_public_domain_year": null,
     "info": "Suchý's Czech text on Brecht/Weill's Moritat von Mackie Messer; PD driven by Weill (†1950 → 2021) and Suchý (alive)"
@@ -595,6 +602,7 @@
     "bpm": 105,
     "composer": "Jiří Šlitr",
     "lyricist": "Jiří Suchý",
+    "singer": "Jelínek",
     "year_first_published": 1963,
     "eu_public_domain_year": 2040,
     "info": "Semafor duet (recorded 1963); suchý book 'Motýl' 1965; PD driven by Šlitr (†1969 → 2040); Suchý alive"
@@ -625,6 +633,7 @@
     "input_file": "orion/to_bude_asi_tim.txt",
     "composer": "Wabi Ryvola",
     "lyricist": "Wabi Ryvola",
+    "singer": "Wabi Ryvola",
     "year_first_published": 1981,
     "eu_public_domain_year": 2066,
     "info": "Hoboes song (Wabi Ryvola, †1995 → 2066); first released on LP Zvláštní znamení touha (1981); Miki Ryvola alive (per 2024 bio)"
@@ -655,6 +664,7 @@
     "bpm": 147,
     "composer": "Ladislav Štaidl, Antonín Gondolán",
     "lyricist": "Eduard Krečmar",
+    "singer": "Yvonne Přenosilová",
     "year_first_published": 1967,
     "eu_public_domain_year": 2078,
     "info": "Hit of Yvonne Přenosilová (1967); PD driven by Gondolán (†2017 → 2078); Krečmar †2017 → 2078, Štaidl alive"
@@ -665,6 +675,7 @@
     "split_lines": [36],
     "composer": "Bohuslav Ondráček",
     "lyricist": "Pavel Vrba",
+    "singer": "Marta Kubišová",
     "year_first_published": 1970,
     "eu_public_domain_year": null,
     "info": "Marta Kubišová song from album Songy a navečky (1969/1970); both authors alive"
@@ -675,6 +686,7 @@
     "bpm": 112,
     "composer": "Duke Ellington",
     "lyricist": "Bob Russell (English), Pavel Vrba? (Czech text)",
+    "singer": "Karel Hála",
     "year_first_published": 1942,
     "eu_public_domain_year": null,
     "info": "Czech version of Ellington's 'Don't Get Around Much Anymore' (music 1940, Bob Russell lyrics 1942); Czech text author unverified; Ellington †1974 → 2045, Russell †1992 → 2063"
@@ -703,6 +715,7 @@
     "input_file": "mix/karvina.txt",
     "composer": "Jiří Šíma",
     "lyricist": "Ivan Hlas",
+    "singer": "Richard Tesařík",
     "year_first_published": 1993,
     "eu_public_domain_year": null,
     "info": "Yo Yo Band hit from album Karviná (1993); official credit 'Ivan Hlas, Jiří Šíma'; Hlas alive → PD omitted"
@@ -735,6 +748,7 @@
     "bpm": 75,
     "composer": "Claude François, Jacques Revaux (Comme d'habitude, 1967)",
     "lyricist": "Jan Smigmator (Czech text)",
+    "singer": "Jan Smigmator",
     "year_first_published": 2015,
     "eu_public_domain_year": null,
     "info": "Smigmator's own Czech text on My Way (wrote it in 40 minutes), first on album Time To Swing (2015); Smigmator and Revaux alive → PD omitted"
@@ -841,6 +855,7 @@
     "input_file": "svatba/rnr_pro_beethovena.txt",
     "composer": "Ivan Hlas",
     "lyricist": "Ivan Hlas",
+    "singer": "Ivan Hlas",
     "year_first_published": 1993,
     "eu_public_domain_year": null,
     "info": "Ivan Hlas song, from film Šakalí léta (1993); Hlas alive → PD omitted"
@@ -850,6 +865,7 @@
     "input_file": "svatba/kdyz_jsem_ja_byl_tenkrat_kluk.txt",
     "composer": "Charles Aznavour, Georges Garvarentz (Hier encore, 1964)",
     "lyricist": "Zdeněk Borovec (Czech text)",
+    "singer": "Karel Gott",
     "year_first_published": 1964,
     "eu_public_domain_year": 2089,
     "info": "Gott's 1971 version of Aznavour's 'Hier encore' (1964); PD driven by Aznavour (†2018 → 2089); Garvarentz †1993 → 2064, Borovec †2001 → 2072"
@@ -859,6 +875,7 @@
     "input_file": "svatba/divka_ze_severu.txt",
     "composer": "Bob Dylan (Girl from the North Country, 1963)",
     "lyricist": "Robert Křesťan (Czech text)",
+    "singer": "Robert Křesťan",
     "year_first_published": 2007,
     "eu_public_domain_year": null,
     "info": "Křesťan's Czech text on Dylan's Girl from the North Country (1963, The Freewheelin'); on album Dylanovky (2007); Dylan and Křesťan alive → PD omitted"
@@ -869,6 +886,7 @@
     "split_lines": [40],
     "composer": "Bob Dylan (One More Cup of Coffee, 1976)",
     "lyricist": "Robert Křesťan (Czech text)",
+    "singer": "Robert Křesťan",
     "year_first_published": 1991,
     "eu_public_domain_year": null,
     "info": "Křesťan's Czech text on Dylan's One More Cup of Coffee (Valley Below, 1976); first on debut album Robert Křesťan a Druhá tráva (1991); Dylan and Křesťan alive → PD omitted"
@@ -878,6 +896,7 @@
     "input_file": "svatba/stand_by_me.txt",
     "composer": "Ben E. King, Jerry Leiber, Mike Stoller",
     "lyricist": "Ben E. King, Jerry Leiber, Mike Stoller",
+    "singer": "Ben E. King",
     "year_first_published": 1961,
     "eu_public_domain_year": null,
     "info": "PD driven by Stoller (alive); King †2015 → 2086, Leiber †2011 → 2082"
@@ -897,6 +916,7 @@
     "input_file": "svatba/bridge_over_troubled_water.txt",
     "composer": "Paul Simon",
     "lyricist": "Paul Simon",
+    "singer": "Paul Simon",
     "year_first_published": 1970,
     "eu_public_domain_year": null,
     "info": "Simon & Garfunkel album Bridge over Troubled Water (1970); Simon alive → PD omitted"
@@ -906,6 +926,7 @@
     "input_file": "svatba/svita.txt",
     "composer": "Jaroslav Ježek",
     "lyricist": "Jiří Voskovec, Jan Werich",
+    "singer": "Waldemar Matuška",
     "year_first_published": 1934,
     "eu_public_domain_year": 2052,
     "info": "Slowfox/serenáda of the V+W play Kat a blázen (premiere 19 Oct 1934; also dated 1932 as a standalone song); PD driven by Voskovec (†1981 → 2052); Werich †1980 → 2051, Ježek †1942 → 2013"
@@ -933,6 +954,7 @@
     "input_file": "svatba/honky_tonky_blues.txt",
     "composer": "Jiří Šlitr",
     "lyricist": "Jiří Suchý",
+    "singer": "Jiří Suchý",
     "year_first_published": 1964,
     "eu_public_domain_year": null,
     "info": "Semafor song, first released 1964; PD driven by Šlitr (†1969 → 2040); Suchý alive → omitted"
@@ -942,6 +964,7 @@
     "input_file": "svatba/par_havranich_copanku.txt",
     "composer": "George R. Poulton (Aura Lea, 1861)",
     "lyricist": "Zbyněk Vavřín (Czech text)",
+    "singer": "Karel Gott",
     "year_first_published": 1861,
     "eu_public_domain_year": 2072,
     "info": "Melody = Aura Lea (Poulton/Fosdick, 1861, PD); Czech text by Vavřín for Gott (recorded Jan 1964); Vavřín †2001 → 2072; Elvis's Love Me Tender (1956, credited Presley/Matson, actually Darby) has separate US rights not relevant to this Czech text"
@@ -951,6 +974,7 @@
     "input_file": "svatba/ja_budu_chodit_po_spickach.txt",
     "composer": "Petr Novák",
     "lyricist": "Ivo Plicka",
+    "singer": "Petr Novák",
     "year_first_published": 1965,
     "eu_public_domain_year": null,
     "info": "George and Beatovens basement recording 1965 (radio Houpačka hit), Supraphon single with Flamengo 1967; Novák †1997 → 2068; Plicka alive"
@@ -960,6 +984,7 @@
     "input_file": "svatba/perfect_day.txt",
     "composer": "Lou Reed",
     "lyricist": "Lou Reed",
+    "singer": "Lou Reed",
     "year_first_published": 1972,
     "eu_public_domain_year": 2084,
     "info": "Lou Reed †2013 → 2084; album Transformer (1972, Bowie/Ronson production — recording rights separate)"
@@ -969,6 +994,7 @@
     "input_file": "svatba/sbohem_galanecko.txt",
     "composer": "Vlasta Redl",
     "lyricist": "Vlasta Redl",
+    "singer": "Vlasta Redl",
     "year_first_published": 1989,
     "eu_public_domain_year": null,
     "info": "Not a folk song despite sounding like one — Redl wrote it (originally for AG Flek, then Fleret); Fleret EP 1989, Redl's Staré pecky 1992; Redl alive"
@@ -978,6 +1004,7 @@
     "input_file": "svatba/sbohem_lasko.txt",
     "composer": "Hugues Aufray",
     "lyricist": "Ivo Fischer (Czech text)",
+    "singer": "Waldemar Matuška",
     "year_first_published": 1967,
     "eu_public_domain_year": null,
     "info": "Czech version of Aufray's 'Laisse-moi petite fille' (1965?), sung by Waldemar Matuška (1967); Aufray alive; Fischer †1990 → 2061 for his text"
@@ -987,6 +1014,7 @@
     "input_file": "svatba/ruze_z_texasu.txt",
     "composer": "Traditional (The Yellow Rose of Texas, cca 1858)",
     "lyricist": "Ivo Fischer (Czech text)",
+    "singer": "Waldemar Matuška",
     "year_first_published": 1965,
     "eu_public_domain_year": 2061,
     "info": "Czech version of the 19th-century American ballad The Yellow Rose of Texas (melody PD); Fischer's text for Matuška (1965); PD driven by Fischer (†1990 → 2061)"
@@ -996,6 +1024,7 @@
     "input_file": "svatba/yesterday.txt",
     "composer": "Paul McCartney, John Lennon",
     "lyricist": "Paul McCartney, John Lennon",
+    "singer": "John Lennon",
     "year_first_published": 1965,
     "eu_public_domain_year": null,
     "info": "Beatles, album Help! (1965); McCartney alive → PD omitted (Lennon †1980 → 2051)"
@@ -1032,6 +1061,7 @@
     "input_file": "svatba/mas_chut_majoranky.txt",
     "composer": "Jiří Vondráček",
     "lyricist": "Zdeněk Borovec",
+    "singer": "Karel Zich",
     "year_first_published": 1977,
     "eu_public_domain_year": 2072,
     "info": "Karel Zich song (Bratislavská lyra 1977); PD driven by Borovec (†2001 → 2072); Vondráček alive"
@@ -1041,6 +1071,7 @@
     "input_file": "svatba/kavu_si_osladim.txt",
     "composer": "Ladislav Štaidl",
     "lyricist": "Jiří Štaidl",
+    "singer": "Karel Gott",
     "year_first_published": 1972,
     "eu_public_domain_year": null,
     "info": "Karel Gott song (1972); PD driven by Štaidl (alive); Jiří Štaidl †2020 → 2091 for his text"
@@ -1050,6 +1081,7 @@
     "input_file": "svatba/srouby_do_hlavy.txt",
     "composer": "ORM (Pavel, Petr)",
     "lyricist": "Jan Fišer",
+    "singer": "David Koller",
     "year_first_published": 1988,
     "eu_public_domain_year": null,
     "info": "Lucie's first single 'Pár fíglů' (1988, later 'Šrouby do hlavy' on debut LP 1990); Koller sang; possibly inspired by 'Lonesome Cowboy'; authors alive"
@@ -1060,6 +1092,7 @@
     "bpm": 80,
     "composer": "David Koller, Michal Dvořák",
     "lyricist": "Robert Kodym",
+    "singer": "David Koller",
     "year_first_published": 1994,
     "eu_public_domain_year": null,
     "info": "Title song of Kafka's Amerika film (dir. Vladimír Michálek, 1994), on album Černý kočky mokrý žáby; all authors alive"
@@ -1070,6 +1103,7 @@
     "bpm": 95,
     "composer": "Ivan Král",
     "lyricist": "David Koller",
+    "singer": "David Koller",
     "year_first_published": 1994,
     "eu_public_domain_year": null,
     "info": "On album Černý kočky mokrý žáby (1994), Lenka Dusilová guest vocals; Kral †2023 → 2094; Koller alive"
@@ -1080,6 +1114,7 @@
     "bpm": 95,
     "composer": "Oldřich Janota",
     "lyricist": "Oldřich Janota",
+    "singer": "Fiala",
     "year_first_published": 1995,
     "eu_public_domain_year": null,
     "info": "Mňága & Žďorp's cover of Janota's 'Zrychlený vlak' (written as reaction to Anticharta signing; on Mňága's Ryzí zlato 1995); Janota †2024 → 2095; Fiala alive"
@@ -1089,6 +1124,7 @@
     "input_file": "svatba/vlakem_na_kolin.txt",
     "composer": "Martin Kraus",
     "lyricist": "Zdeněk Vřešťál",
+    "singer": "David Kraus",
     "year_first_published": 1987,
     "eu_public_domain_year": null,
     "info": "Krausberry classic, first on EP Camp (1987); text by Vřešťál (Nerez); both alive"
@@ -1108,6 +1144,7 @@
     "bpm": 143,
     "composer": "Bobby Darin (Jailer, Bring Me Water, 1961)",
     "lyricist": "Ivo Fischer (Czech text)",
+    "singer": "Waldemar Matuška",
     "year_first_published": 1964,
     "eu_public_domain_year": 2061,
     "info": "Czech version of Darin's 'Jailer, Bring Me Water' (1961), brought by conductor Vobruba; Fischer's cowboy text for Matuška (1964); PD driven by Fischer (†1990 → 2061); Darin †1973 → 2044"
@@ -1118,6 +1155,7 @@
     "bpm": 180,
     "composer": "John Denver, Bill Danoff, Taffy Nivert",
     "lyricist": "Pavel Bobek? (Czech text)",
+    "singer": "Pavel Bobek",
     "year_first_published": 1971,
     "eu_public_domain_year": null,
     "info": "Czech version of 'Take Me Home, Country Roads' (1971); Bobek's version classic; Czech text authorship unverified (likely Bobek, †2024 → would-be 2095); Denver †1997 → 2068"
@@ -1147,7 +1185,7 @@
     "input_file": "svatba/moon_river.txt",
     "composer": "Henry Mancini",
     "lyricist": "Johnny Mercer",
-    "singer": "Frank Sinatra",
+    "singer": "Louis Armstrong",
     "year_first_published": 1961,
     "eu_public_domain_year": 2065,
     "info": "From film Breakfast at Tiffany's (1961); PD driven by Mancini (†1994 → 2065); Mercer †1976 → 2047"
@@ -1167,6 +1205,7 @@
     "input_file": "svatba/all_along_the_watchtower.txt",
     "composer": "Bob Dylan",
     "lyricist": "Bob Dylan",
+    "singer": "Bob Dylan",
     "year_first_published": 1967,
     "eu_public_domain_year": null,
     "info": "From album John Wesley Harding (1967); Dylan alive → PD omitted; file is chords only"
@@ -1176,6 +1215,7 @@
     "input_file": "orion/louda_se.txt",
     "composer": "Jean Gaston Renard (Un ange est venu / Losing You)",
     "lyricist": "Jiří Štaidl, Rostislav Černý (Czech text), Carl Sigman (English)",
+    "singer": "Marta Kubišová",
     "year_first_published": 1965,
     "eu_public_domain_year": null,
     "info": "Kubišová's first hit (rec. Jan 1965), Czech version of Brenda Lee's Losing You (1963); Renard and Černý alive → PD omitted; Štaidl †2020 → 2091 for his text"
@@ -1196,6 +1236,7 @@
     "input_file": "orion/saskove.txt",
     "composer": "Petr Hapka",
     "lyricist": "Michal Horáček",
+    "singer": "Bolek Polívka",
     "year_first_published": 1987,
     "eu_public_domain_year": null,
     "info": "From Bolek Polívka's TV show Manéž (from 1987); Hapka †2014 → 2085; Horáček alive → omitted"
@@ -1225,6 +1266,7 @@
     "input_file": "orion/tak_abyste_to_vedela.txt",
     "composer": "Jiří Šlitr",
     "lyricist": "Jiří Suchý",
+    "singer": "Hana Hegerová, Waldemar Matuška, Karel Gott",
     "year_first_published": 1964,
     "eu_public_domain_year": null,
     "info": "From film Kdyby tisíc klarinetů (1964), sung by Hegerová/Gott/Matuška; PD driven by Šlitr (†1969 → 2040); Suchý alive → omitted"
@@ -1234,6 +1276,7 @@
     "input_file": "orion/hic.txt",
     "composer": "Ivan Mládek",
     "lyricist": "František Prošek",
+    "singer": "Ivan Mládek",
     "year_first_published": 1976,
     "eu_public_domain_year": null,
     "info": "Banjo Band; featured in the 1976 TV program of the same name; both authors alive → PD omitted"
