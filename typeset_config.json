@@ -716,25 +716,50 @@
   "on_the_sunny": {
     "title": "On The Sunny Side Of The Street",
     "input_file": "jazz/on_the_sunny.txt",
-    "bpm": 112
+    "bpm": 112,
+    "composer": "Jimmy McHugh",
+    "lyricist": "Dorothy Fields",
+    "year_first_published": 1930,
+    "eu_public_domain_year": 2045,
+    "info": "From Broadway revue Lew Leslie's International Revue (1930); PD driven by Fields (†1974 → 2045); McHugh †1969 → 2040"
   },
   "mile": {
     "title": "Míle",
-    "input_file": "svatba/mile.txt"
+    "input_file": "svatba/mile.txt",
+    "composer": "Bob Dylan (Blowin' in the Wind, 1963)",
+    "lyricist": "Ivo Fischer (Czech text)",
+    "year_first_published": 1968,
+    "eu_public_domain_year": null,
+    "info": "Czech version of Dylan's 'Blowin' in the Wind' (1963), sung by Waldemar Matuška 1968; whole-song PD driven by Dylan (alive) → omitted; Fischer †1990 → 2061 for his text"
   },
   "angie": {
     "title": "Angie",
-    "input_file": "svatba/angie.txt"
+    "input_file": "svatba/angie.txt",
+    "composer": "Mick Jagger, Keith Richards",
+    "lyricist": "Mick Jagger, Keith Richards",
+    "year_first_published": 1973,
+    "eu_public_domain_year": null,
+    "info": "Rolling Stones, album Goats Head Soup (1973); both authors alive"
   },
   "hallelujah": {
     "title": "Hallelujah",
     "input_file": "svatba/hallelujah.txt",
-    "split_lines": [42, 86]
+    "split_lines": [42, 86],
+    "composer": "Leonard Cohen",
+    "lyricist": "Leonard Cohen",
+    "year_first_published": 1984,
+    "eu_public_domain_year": 2087,
+    "info": "PD driven by Cohen (†2016 → 2087)"
   },
   "morning_has_broken": {
     "title": "Morning Has Broken",
     "input_file": "svatba/morning_has_broken.txt",
-    "split_lines": [43]
+    "split_lines": [43],
+    "composer": "Traditional (Gaelic tune Bunessan)",
+    "lyricist": "Eleanor Farjeon",
+    "year_first_published": 1931,
+    "eu_public_domain_year": 2036,
+    "info": "Hymn text by Farjeon (†1965 → 2036) on traditional Gaelic melody; Cat Stevens recording 1971 (Rick Wakeman arrangement — recording rights separate)"
   },
   "sunday_morning": {
     "title": "Sunday Morning",
