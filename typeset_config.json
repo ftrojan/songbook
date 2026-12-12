@@ -375,6 +375,7 @@
     "bpm": 175,
     "composer": "Milton Ager",
     "lyricist": "Jack Yellen",
+    "singer": "John Lennon",
     "year_first_published": 1927,
     "eu_public_domain_year": 2062
   },
@@ -559,6 +560,7 @@
     "input_file": "musical/new_york.txt",
     "composer": "John Kander",
     "lyricist": "Fred Ebb",
+    "singer": "Frank Sinatra",
     "year_first_published": 1977,
     "eu_public_domain_year": null,
     "info": "Czech adaptation; author of the Czech text unattributed. PD driven by Kander (b. 1927, alive)"
@@ -792,6 +794,7 @@
     "input_file": "svatba/angie.txt",
     "composer": "Mick Jagger, Keith Richards",
     "lyricist": "Mick Jagger, Keith Richards",
+    "singer": "Mick Jagger",
     "year_first_published": 1973,
     "eu_public_domain_year": null,
     "info": "Rolling Stones, album Goats Head Soup (1973); both authors alive"
@@ -802,6 +805,7 @@
     "split_lines": [42, 86],
     "composer": "Leonard Cohen",
     "lyricist": "Leonard Cohen",
+    "singer": "Leonard Cohen",
     "year_first_published": 1984,
     "eu_public_domain_year": 2087,
     "info": "PD driven by Cohen (†2016 → 2087)"
@@ -812,6 +816,7 @@
     "split_lines": [43],
     "composer": "Traditional (Gaelic tune Bunessan)",
     "lyricist": "Eleanor Farjeon",
+    "singer": "Cat Stevens",
     "year_first_published": 1931,
     "eu_public_domain_year": 2036,
     "info": "Hymn text by Farjeon (†1965 → 2036) on traditional Gaelic melody; Cat Stevens recording 1971 (Rick Wakeman arrangement — recording rights separate)"
@@ -822,6 +827,7 @@
     "split_lines": [43],
     "composer": "Lou Reed, John Cale",
     "lyricist": "Lou Reed",
+    "singer": "The Velvet Underground",
     "year_first_published": 1966,
     "eu_public_domain_year": 2089,
     "info": "Velvet Underground, single Dec 1966 (album 1967); PD driven by Reed (†2013 → 2089); Cale alive"
@@ -831,6 +837,7 @@
     "input_file": "svatba/over_the_rainbow.txt",
     "composer": "Harold Arlen",
     "lyricist": "E.Y. Harburg",
+    "singer": "Judy Garland",
     "year_first_published": 1939,
     "eu_public_domain_year": 2052,
     "info": "From film The Wizard of Oz (1939); PD driven by Harburg (†1981 → 2052); Arlen †1986 → 2057"
