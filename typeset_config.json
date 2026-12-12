@@ -1177,14 +1177,23 @@
     "year_first_published": 1939,
     "eu_public_domain_year": 2061,
     "info": "PD driven by Van Heusen (†1990 → 2061); Mercer †1976 → 2047"
-    "bpm": 105
   },
   "tak_abyste_to_vedela": {
     "title": "Tak abyste to věděla",
-    "input_file": "orion/tak_abyste_to_vedela.txt"
+    "input_file": "orion/tak_abyste_to_vedela.txt",
+    "composer": "Jiří Šlitr",
+    "lyricist": "Jiří Suchý",
+    "year_first_published": 1964,
+    "eu_public_domain_year": null,
+    "info": "From film Kdyby tisíc klarinetů (1964), sung by Hegerová/Gott/Matuška; PD driven by Šlitr (†1969 → 2040); Suchý alive → omitted"
   },
   "hic": {
     "title": "Když je v Praze abnormální hic",
-    "input_file": "orion/hic.txt"
+    "input_file": "orion/hic.txt",
+    "composer": "Ivan Mládek",
+    "lyricist": "František Prošek",
+    "year_first_published": 1976,
+    "eu_public_domain_year": null,
+    "info": "Banjo Band; featured in the 1976 TV program of the same name; both authors alive → PD omitted"
   }
 }
