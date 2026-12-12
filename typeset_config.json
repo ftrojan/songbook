@@ -324,29 +324,49 @@
   "divka_k_rytmu_zrozena": {
     "title": "Dívka k rytmu zrozená",
     "input_file": "orion/divka_k_rytmu_zrozena.txt",
-    "split_lines": []
+    "split_lines": [],
+    "composer": "Alfons Jindra",
+    "lyricist": "Jaroslav Moravec",
+    "year_first_published": 1940,
+    "eu_public_domain_year": 2025
   },
   "aint_she_sweet": {
     "title": "Ain't She Sweet (Anči sviť)",
     "input_file": "jazz/aint_she_sweet.txt",
     "split_lines": [],
-    "bpm": 175
+    "bpm": 175,
+    "composer": "Milton Ager",
+    "lyricist": "Jack Yellen",
+    "year_first_published": 1927,
+    "eu_public_domain_year": 2062
   },
   "aint_she_sweet_en": {
     "title": "Ain't She Sweet",
     "input_file": "jazz/aint_she_sweet_en.txt",
     "split_lines": [],
-    "bpm": 175
+    "bpm": 175,
+    "composer": "Milton Ager",
+    "lyricist": "Jack Yellen",
+    "year_first_published": 1927,
+    "eu_public_domain_year": 2062
   },
   "moondance": {
     "title": "Moondance",
     "input_file": "jazz/moondance.txt",
-    "split_lines": [42]
+    "split_lines": [42],
+    "composer": "Van Morrison",
+    "lyricist": "Van Morrison",
+    "year_first_published": 1970,
+    "eu_public_domain_year": null
   },
   "strangers_in_the_night": {
     "title": "Strangers in the night",
     "input_file": "jazz/strangers_in_the_night.txt",
-    "split_lines": []
+    "split_lines": [],
+    "composer": "Bert Kaempfert",
+    "lyricist": "Charles Singleton, Eddie Snyder",
+    "year_first_published": 1966,
+    "eu_public_domain_year": 2066
   },
   "fly_me_to_the_moon": {
     "title": "Fly me to the moon",
