@@ -16,7 +16,7 @@
     "bpm": 118,
     "composer": "Emil Ludvík",
     "lyricist": "Jaroslav Moravec",
-    "eu_public_domain_year": 2078
+    "year_first_published": 1941
   },
   "pochod_svatych": {
     "title": "Pochod svatých",
@@ -70,7 +70,8 @@
     "composer": "Luiz Bonfá",
     "lyricist": "Antônio Maria",
     "year_first_published": 1959,
-    "eu_public_domain_year": 2089
+    "eu_public_domain_year": 2086,
+    "info": "English text: 1963 adaptation \"Carnival\" (G. D. Weiss, H. Peretti, L. Creatore); PD driven by Creatore (†2015)"
   },
   "black_orpheus_instr": {
     "title": "Black Orpheus",
@@ -79,7 +80,8 @@
     "composer": "Luiz Bonfá",
     "lyricist": "Antônio Maria",
     "year_first_published": 1959,
-    "eu_public_domain_year": 2089
+    "eu_public_domain_year": 2086,
+    "info": "English text: 1963 adaptation \"Carnival\" (G. D. Weiss, H. Peretti, L. Creatore); PD driven by Creatore (†2015)"
   },
   "corcovado": {
     "title": "Corcovado",
@@ -88,33 +90,53 @@
     "composer": "Antônio Carlos Jobim",
     "lyricist": "Antônio Carlos Jobim",
     "year_first_published": 1960,
-    "eu_public_domain_year": 2088
+    "eu_public_domain_year": 2065
   },
   "destivy_den": {
     "title": "Deštivý den (Some of These Days)",
-    "input_file": "jazz/destivy_den.txt"
+    "input_file": "jazz/destivy_den.txt",
+    "composer": "Shelton Brooks",
+    "lyricist": "Josef Kainar",
+    "year_first_published": 1910,
+    "eu_public_domain_year": 2042
   },
   "zivot_je_jen_nahoda": {
     "title": "Život je jen náhoda",
     "input_file": "orion/zivot_je_jen_nahoda.txt",
-    "bpm": 112
+    "bpm": 112,
+    "composer": "Jaroslav Ježek",
+    "lyricist": "Jan Werich, Jiří Voskovec",
+    "year_first_published": 1932,
+    "eu_public_domain_year": 2052
   },
   "klobouk_ve_krovi": {
     "title": "Klobouk ve křoví",
     "input_file": "jazz/klobouk_ve_krovi.txt",
-    "bpm": 83
+    "bpm": 83,
+    "composer": "Jaroslav Ježek",
+    "lyricist": "Jan Werich, Jiří Voskovec",
+    "year_first_published": 1934,
+    "eu_public_domain_year": 2052
   },
   "sedavam": {
     "title": "Sedávám na domovních schodech",
     "input_file": "jazz/sedavam.txt",
     "split_lines": [41],
-    "bpm": 130
+    "bpm": 130,
+    "composer": "Saul Chaplin, Sammy Cahn",
+    "lyricist": "Josef Kainar",
+    "year_first_published": 1936,
+    "eu_public_domain_year": 2068
   },
   "sedavam_m": {
     "title": "Sedávám na domovních schodech",
     "input_file": "jazz/sedavam_m.txt",
     "split_lines": [42],
-    "bpm": 130
+    "bpm": 130,
+    "composer": "Saul Chaplin, Sammy Cahn",
+    "lyricist": "Josef Kainar",
+    "year_first_published": 1936,
+    "eu_public_domain_year": 2068
   },
   "praminek_vlasu": {
     "title": "Pramínek vlasů",
