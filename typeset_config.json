@@ -140,30 +140,50 @@
   },
   "praminek_vlasu": {
     "title": "Pramínek vlasů",
-    "input_file": "orion/praminek_vlasu.txt"
+    "input_file": "orion/praminek_vlasu.txt",
+    "composer": "Jiří Suchý",
+    "lyricist": "Jiří Suchý",
+    "year_first_published": 1959,
+    "eu_public_domain_year": null
   },
   "mival_jsem_klobouk": {
     "title": "Míval jsem klobouk",
     "input_file": "jazz/mival_jsem_klobouk.txt",
     "split_lines": [34],
-    "bpm": 170
+    "bpm": 170,
+    "composer": "Ivan Mládek",
+    "lyricist": "Josef Kainar",
+    "year_first_published": 1977,
+    "eu_public_domain_year": null
   },
   "mival_jsem_klobouk_v2": {
     "title": "Míval jsem klobouk",
     "input_file": "svatba/mival_jsem_klobouk.txt",
     "split_lines": [44],
-    "bpm": 170
+    "bpm": 170,
+    "composer": "Ivan Mládek",
+    "lyricist": "Josef Kainar",
+    "year_first_published": 1977,
+    "eu_public_domain_year": null
   },
   "uz_davno_nejsem_dite": {
     "title": "Už dávno nejsem dítě",
     "input_file": "orion/uz_davno_nejsem_dite.txt",
-    "split_lines": [36]
+    "split_lines": [36],
+    "composer": "Frank Perkins",
+    "lyricist": "Mitchell Parish, Jiří Suchý",
+    "year_first_published": 1934,
+    "eu_public_domain_year": 2085
   },
   "l_o_v_e": {
     "title": "L-O-V-E",
     "input_file": "jazz/l_o_v_e.txt",
     "split_lines": [29],
-    "bpm": 130
+    "bpm": 130,
+    "composer": "Bert Kaempfert",
+    "lyricist": "Milt Gabler",
+    "year_first_published": 1964,
+    "eu_public_domain_year": 2072
   },
   "blues_na_cestu_posledni": {
     "title": "Blues na cestu poslední",
