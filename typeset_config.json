@@ -648,8 +648,8 @@
   "karlovi_75": {
     "title": "Karlovi 75",
     "input_file": "mix/karlovi_75.txt",
-    "composer": null,
-    "lyricist": null,
+    "composer": "Taxmen",
+    "lyricist": "Rosta Drkule",
     "year_first_published": null,
     "info": "Homemade 75th birthday song for Karel (band's own lyrics on borrowed chords, mentions Harrachov/Waltr engines); no commercial authorship"
   },
@@ -659,32 +659,58 @@
     "split_lines": [43],
     "composer": "Vladimír Mišík",
     "lyricist": "Jiří Smetana",
+    "singer": "Vladimír Mišík",
     "year_first_published": 1969,
     "eu_public_domain_year": 2087,
     "info": "Blue Effect / Vladimír Mišík (Sunny Grave, 1968; single 'Slunečný hrob/I've Got My Mojo Working' 1969, LP Meditace 1970); dedicated in memoriam to Jan Palach; Mišík alive; Smetana †2016 → 2087"
   },
   "karvina": {
     "title": "Karviná",
-    "input_file": "mix/karvina.txt"
+    "input_file": "mix/karvina.txt",
+    "composer": "Jiří Šíma",
+    "lyricist": "Ivan Hlas",
+    "year_first_published": 1993,
+    "eu_public_domain_year": null,
+    "info": "Yo Yo Band hit from album Karviná (1993); official credit 'Ivan Hlas, Jiří Šíma'; Hlas alive → PD omitted"
   },
   "they_cant_take": {
     "title": "They Can't Take That Away From Me",
     "input_file": "jazz/they_cant_take.txt",
-    "bpm": 120
+    "bpm": 120,
+    "composer": "George Gershwin",
+    "lyricist": "Ira Gershwin",
+    "year_first_published": 1937,
+    "eu_public_domain_year": 2054,
+    "info": "PD driven by Ira Gershwin (†1983 → 2054); George Gershwin †1937 → 2008"
   },
   "my_way": {
     "title": "My Way",
     "input_file": "orion/my_way.txt",
-    "bpm": 75
+    "bpm": 75,
+    "composer": "Claude François, Jacques Revaux (Comme d'habitude, 1967)",
+    "lyricist": "Paul Anka (English lyrics)",
+    "year_first_published": 1969,
+    "eu_public_domain_year": null,
+    "info": "English version of 'Comme d'habitude' (1967); Sinatra recording 1969; Anka and Revaux alive → PD omitted"
   },
   "za_svym_snem_jit": {
     "title": "Za svým snem jít",
     "input_file": "orion/za_svym_snem_jit.txt",
-    "bpm": 75
+    "bpm": 75,
+    "composer": "Claude François, Jacques Revaux (Comme d'habitude, 1967)",
+    "lyricist": "Jan Smigmator (Czech text)",
+    "year_first_published": 2015,
+    "eu_public_domain_year": null,
+    "info": "Smigmator's own Czech text on My Way (wrote it in 40 minutes), first on album Time To Swing (2015); Smigmator and Revaux alive → PD omitted"
   },
   "sweet_georgia_brown": {
     "title": "Sweet Georgia Brown",
     "input_file": "jazz/sweet_georgia_brown.txt",
+    "composer": "Ben Bernie, Maceo Pinkard",
+    "lyricist": "Kenneth Casey",
+    "year_first_published": 1925,
+    "eu_public_domain_year": 2036,
+    "info": "File is instrumental (chords only); whole-song PD driven by Casey (†1965 → 2036); Pinkard †1962 → 2033, Bernie †1943 → 2014",
     "bpm": 200
   },
   "on_the_sunny": {
