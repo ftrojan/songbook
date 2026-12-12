@@ -93,6 +93,7 @@
     "split_lines": [42],
     "composer": "Antônio Carlos Jobim",
     "lyricist": "Antônio Carlos Jobim",
+    "singer": "Frank Sinatra",
     "year_first_published": 1960,
     "eu_public_domain_year": 2065
   },
@@ -240,6 +241,7 @@
     "bpm": 65,
     "composer": "George Gershwin",
     "lyricist": "DuBose Heyward, Ira Gershwin",
+    "singer": "Lana Del Rey",
     "year_first_published": 1935,
     "eu_public_domain_year": 2054
   },
@@ -268,6 +270,7 @@
     "split_lines": [31, 73],
     "composer": "C. Carson Parks",
     "lyricist": "C. Carson Parks",
+    "singer": "Frank Sinatra, Nancy Sinatra",
     "year_first_published": 1966,
     "eu_public_domain_year": 2076
   },
@@ -377,6 +380,7 @@
     "split_lines": [],
     "composer": "Bert Kaempfert",
     "lyricist": "Charles Singleton, Eddie Snyder",
+    "singer": "Frank Sinatra",
     "year_first_published": 1966,
     "eu_public_domain_year": 2066
   },
@@ -387,6 +391,7 @@
     "bpm": 144,
     "composer": "Bart Howard",
     "lyricist": "Bart Howard",
+    "singer": "Frank Sinatra",
     "year_first_published": 1954,
     "eu_public_domain_year": 2075
   },
@@ -396,6 +401,7 @@
     "split_lines": [39],
     "composer": "Duke Ellington",
     "lyricist": "Irving Mills",
+    "singer": "Chantz",
     "year_first_published": 1932,
     "eu_public_domain_year": 2056
   },
@@ -405,6 +411,7 @@
     "split_lines": [38],
     "composer": "Antônio Carlos Jobim",
     "lyricist": "Antônio Carlos Jobim",
+    "singer": "Frank Sinatra",
     "year_first_published": 1967,
     "eu_public_domain_year": 2065
   },
@@ -506,6 +513,7 @@
     "bpm": 160,
     "composer": "Isham Jones",
     "lyricist": "Gus Kahn",
+    "singer": "Frank Sinatra",
     "year_first_published": 1924,
     "eu_public_domain_year": 2012
   },
@@ -515,6 +523,7 @@
     "bpm": 95,
     "composer": "Johnny Mandel",
     "lyricist": "Paul Francis Webster",
+    "singer": "Frank Sinatra",
     "year_first_published": 1965,
     "eu_public_domain_year":  2091
   },
@@ -696,6 +705,7 @@
     "bpm": 120,
     "composer": "George Gershwin",
     "lyricist": "Ira Gershwin",
+    "singer": "Frank Sinatra",
     "year_first_published": 1937,
     "eu_public_domain_year": 2054,
     "info": "PD driven by Ira Gershwin (†1983 → 2054); George Gershwin †1937 → 2008"
@@ -706,6 +716,7 @@
     "bpm": 75,
     "composer": "Claude François, Jacques Revaux (Comme d'habitude, 1967)",
     "lyricist": "Paul Anka (English lyrics)",
+    "singer": "Frank Sinatra",
     "year_first_published": 1969,
     "eu_public_domain_year": null,
     "info": "English version of 'Comme d'habitude' (1967); Sinatra recording 1969; Anka and Revaux alive → PD omitted"
@@ -736,6 +747,7 @@
     "bpm": 112,
     "composer": "Jimmy McHugh",
     "lyricist": "Dorothy Fields",
+    "singer": "Frank Sinatra",
     "year_first_published": 1930,
     "eu_public_domain_year": 2045,
     "info": "From Broadway revue Lew Leslie's International Revue (1930); PD driven by Fields (†1974 → 2045); McHugh †1969 → 2040"
@@ -1108,6 +1120,7 @@
     "bpm": 200,
     "composer": "Duke Ellington, Juan Tizol",
     "lyricist": "Irving Mills (words)",
+    "singer": null,
     "year_first_published": 1936,
     "eu_public_domain_year": 2056,
     "info": "Instrumental file (no lyrics); PD driven by Irving Mills (†1985 → 2056); Tizol †1984 → 2055, Ellington †1974 → 2045"
@@ -1126,6 +1139,7 @@
     "input_file": "svatba/moon_river.txt",
     "composer": "Henry Mancini",
     "lyricist": "Johnny Mercer",
+    "singer": "Frank Sinatra",
     "year_first_published": 1961,
     "eu_public_domain_year": 2065,
     "info": "From film Breakfast at Tiffany's (1961); PD driven by Mancini (†1994 → 2065); Mercer †1976 → 2047"
@@ -1183,6 +1197,7 @@
     "input_file": "jazz/brasil.txt",
     "composer": "Ary Barroso",
     "lyricist": "Ary Barroso",
+    "singer": "Anima Nova",
     "year_first_published": 1939,
     "eu_public_domain_year": 2035,
     "info": "Instrumental file; Barroso †1964 → 2035"
@@ -1192,6 +1207,7 @@
     "input_file": "jazz/i_thought_about_you.txt",
     "composer": "Jimmy Van Heusen",
     "lyricist": "Johnny Mercer",
+    "singer": "Frank Sinatra",
     "year_first_published": 1939,
     "eu_public_domain_year": 2061,
     "info": "PD driven by Van Heusen (†1990 → 2061); Mercer †1976 → 2047"
