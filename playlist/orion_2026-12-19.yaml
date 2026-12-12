@@ -49,8 +49,8 @@ songs:
   - name: vsichni_tancovat_jdou
     key: C
     note: Zpěv Filip
-  - name: sklipek
-    key: Gm
+  - name: po_desti
+    key: C
     note: Martina
   - name: end
   - name: hic

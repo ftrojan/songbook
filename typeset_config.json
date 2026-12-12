@@ -232,27 +232,47 @@
   "summertime": {
     "title": "Summertime",
     "input_file": "jazz/summertime.txt",
-    "bpm": 65
+    "bpm": 65,
+    "composer": "George Gershwin",
+    "lyricist": "DuBose Heyward, Ira Gershwin",
+    "year_first_published": 1935,
+    "eu_public_domain_year": 2054
   },
   "autumn_leaves": {
     "title": "Autumn Leaves",
     "input_file": "jazz/autumn_leaves.txt",
-    "bpm": 88
+    "bpm": 88,
+    "composer": "Joseph Kosma",
+    "lyricist": "Jacques Prévert, Johnny Mercer",
+    "year_first_published": 1945,
+    "eu_public_domain_year": 2048
   },
   "dream_a_little_dream": {
     "title": "Dream a Little Dream of Me",
     "input_file": "jazz/dream_a_little_dream.txt",
-    "split_lines": [43]
+    "split_lines": [43],
+    "composer": "Fabian Andre, Wilbur Schwandt",
+    "lyricist": "Gus Kahn",
+    "year_first_published": 1931,
+    "eu_public_domain_year": 2069
   },
   "something_stupid": {
     "title": "Something Stupid",
     "input_file": "jazz/something_stupid.txt",
-    "split_lines": [31, 73]
+    "split_lines": [31, 73],
+    "composer": "C. Carson Parks",
+    "lyricist": "C. Carson Parks",
+    "year_first_published": 1966,
+    "eu_public_domain_year": 2076
   },
   "hello_dolly": {
     "title": "Hello Dolly",
     "input_file": "jazz/hello_dolly.txt",
-    "split_lines": [39]
+    "split_lines": [39],
+    "composer": "Jerry Herman",
+    "lyricist": "Jerry Herman",
+    "year_first_published": 1964,
+    "eu_public_domain_year": 2090
   },
   "raindrops": {
     "title": "Raindrops",
