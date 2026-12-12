@@ -418,27 +418,47 @@
   "jednou_mi_fotr_povida": {
     "title": "Jednou mi fotr povídá",
     "input_file": "mix/jednou_mi_fotr_povida.txt",
-    "split_lines": []
+    "split_lines": [],
+    "composer": "Ivan Hlas",
+    "lyricist": "Ivan Hlas",
+    "year_first_published": 1992,
+    "eu_public_domain_year": null
   },
   "ceresne": {
-    "title": "Čerešně",
+    "title": "Čerešne",
     "input_file": "mix/ceresne.txt",
-    "split_lines": []
+    "split_lines": [],
+    "composer": "Jaro Filip",
+    "lyricist": "Milan Lasica",
+    "year_first_published": 1982,
+    "eu_public_domain_year": 2090
   },
   "rikej_mi_to_prosim": {
     "title": "Říkej mi to potichoučku",
     "input_file": "orion/rikej_mi_to_prosim.txt",
-    "bpm": 170
+    "bpm": 170,
+    "composer": "Václav Pokorný",
+    "lyricist": "Jiří Mládek",
+    "year_first_published": 1946,
+    "eu_public_domain_year": null
   },
   "rikej_mi_to_prosim_m": {
     "title": "Říkej mi to potichoučku (M verze)",
     "input_file": "orion/rikej_mi_to_prosim_m.txt",
-    "bpm": 170
+    "bpm": 170,
+    "composer": "Václav Pokorný",
+    "lyricist": "Jiří Mládek",
+    "year_first_published": 1946,
+    "eu_public_domain_year": null
   },
   "green_dolphin": {
     "title": "Green Dolphin Street",
     "input_file": "jazz/green_dolphin_street.txt",
-    "bpm": 120
+    "bpm": 120,
+    "composer": "Bronislau Kaper",
+    "lyricist": "Ned Washington",
+    "year_first_published": 1947,
+    "eu_public_domain_year": 2054
   },
   "minor_swing": {
     "title": "Minor Swing",
