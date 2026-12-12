@@ -473,6 +473,7 @@
     "input_file": "jazz/watermelon_man.txt",
     "bpm": 113,
     "composer": "Herbie Hancock",
+    "singer": "Jean King",
     "year_first_published": 1962
   },
   "softly": {
@@ -512,24 +513,47 @@
   },
   "new_york": {
     "title": "New York",
-    "input_file": "musical/new_york.txt"
+    "input_file": "musical/new_york.txt",
+    "composer": "John Kander",
+    "lyricist": "Fred Ebb",
+    "year_first_published": 1977,
+    "eu_public_domain_year": null,
+    "info": "Czech adaptation; author of the Czech text unattributed. PD driven by Kander (b. 1927, alive)"
   },
   "brandejs": {
     "title": "Brandejs",
-    "input_file": "orion/brandejs.txt"
+    "input_file": "orion/brandejs.txt",
+    "composer": "Willie Dixon",
+    "lyricist": "Jaroslav Müller",
+    "year_first_published": 1955,
+    "eu_public_domain_year": null,
+    "info": "Bluesberry's Czech text (1987) on Dixon's \"My Babe\" (1955), itself based on traditional \"This Train\""
   },
   "tabacek": {
     "title": "Tabáček",
-    "input_file": "mix/tabacek.txt"
+    "input_file": "mix/tabacek.txt",
+    "composer": "František Táborský",
+    "lyricist": "Pavel Grohman",
+    "year_first_published": 2005,
+    "eu_public_domain_year": 2079
   },
   "most_pres_minulost": {
     "title": "Most přes minulost",
     "input_file": "mlha/most_pres_minulost.txt",
-    "split_lines": [37]
+    "split_lines": [37],
+    "composer": "Ondřej Soukup",
+    "lyricist": "Gabriela Osvaldová",
+    "year_first_published": 2000,
+    "eu_public_domain_year": null
   },
   "mackie_messer": {
     "title": "Mackie Messer",
-    "input_file": "mix/mackie_messer.txt"
+    "input_file": "mix/mackie_messer.txt",
+    "composer": "Kurt Weill",
+    "lyricist": "Jiří Suchý",
+    "year_first_published": 1928,
+    "eu_public_domain_year": null,
+    "info": "Suchý's Czech text on Brecht/Weill's Moritat von Mackie Messer; PD driven by Weill (†1950 → 2021) and Suchý (alive)"
   },
   "motyl": {
     "title": "Motýl",
