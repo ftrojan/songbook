@@ -47,28 +47,48 @@
     "title": "Starej pán",
     "input_file": "jazz/starej_pan.txt",
     "split_lines": [38],
-    "bpm": 115
+    "bpm": 115,
+    "composer": "Petr Skoumal",
+    "lyricist": "Petr Skoumal",
+    "year_first_published": 1990,
+    "eu_public_domain_year": 2085
   },
   "sway": {
     "title": "Sway",
     "input_file": "jazz/sway.txt",
     "split_lines": [40],
-    "bpm": 126
+    "bpm": 126,
+    "composer": "Luis Demetrio, Pablo Beltrán Ruiz",
+    "lyricist": "Norman Gimbel",
+    "year_first_published": 1953,
+    "eu_public_domain_year": 2089
   },
   "black_orpheus": {
     "title": "Black Orpheus",
     "input_file": "jazz/black_orpheus.txt",
-    "split_lines": [38]
+    "split_lines": [38],
+    "composer": "Luiz Bonfá",
+    "lyricist": "Antônio Maria",
+    "year_first_published": 1959,
+    "eu_public_domain_year": 2089
   },
   "black_orpheus_instr": {
     "title": "Black Orpheus",
     "input_file": "jazz/black_orpheus_instr.txt",
-    "split_lines": [38]
+    "split_lines": [38],
+    "composer": "Luiz Bonfá",
+    "lyricist": "Antônio Maria",
+    "year_first_published": 1959,
+    "eu_public_domain_year": 2089
   },
   "corcovado": {
     "title": "Corcovado",
     "input_file": "jazz/corcovado.txt",
-    "split_lines": [42]
+    "split_lines": [42],
+    "composer": "Antônio Carlos Jobim",
+    "lyricist": "Antônio Carlos Jobim",
+    "year_first_published": 1960,
+    "eu_public_domain_year": 2088
   },
   "destivy_den": {
     "title": "Deštivý den (Some of These Days)",
