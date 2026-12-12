@@ -6,6 +6,7 @@
     "bpm": 140,
     "composer": "Gerald Marks",
     "lyricist": "Seymour Simons",
+    "singer": "Michael Bublé",
     "year_first_published": 1931,
     "eu_public_domain_year": 2077
   },
@@ -16,7 +17,9 @@
     "bpm": 118,
     "composer": "Emil Ludvík",
     "lyricist": "Jaroslav Moravec",
-    "year_first_published": 1941
+    "year_first_published": 1941,
+    "eu_public_domain_year": null,
+    "info": "PD driven by Moravec (†1954 → 2025)? — value deliberately left out: name collision (multiple Jaroslav Moravecs, see batch 2 discussion)"
   },
   "pochod_svatych": {
     "title": "Pochod svatých",
@@ -60,6 +63,7 @@
     "bpm": 126,
     "composer": "Luis Demetrio, Pablo Beltrán Ruiz",
     "lyricist": "Norman Gimbel",
+    "singer": "Michael Bublé",
     "year_first_published": 1953,
     "eu_public_domain_year": 2089
   },
@@ -290,6 +294,7 @@
     "split_lines": [43],
     "composer": "Kurt Weill",
     "lyricist": "Bertolt Brecht, Marc Blitzstein",
+    "singer": "Bobby Darin",
     "year_first_published": 1928,
     "eu_public_domain_year": 2036
   },
@@ -299,6 +304,7 @@
     "split_lines": [41],
     "composer": "Eddy Arnold",
     "lyricist": "Cindy Walker",
+    "singer": "Ray Charles",
     "year_first_published": 1955,
     "eu_public_domain_year": 2077
   },
@@ -318,6 +324,7 @@
     "bpm": 90,
     "composer": "Tony Renis",
     "lyricist": "Ervin Drake, Alberto Testa",
+    "singer": "Michael Bublé",
     "year_first_published": 1962,
     "eu_public_domain_year": 2086
   },
@@ -356,6 +363,7 @@
     "split_lines": [42],
     "composer": "Van Morrison",
     "lyricist": "Van Morrison",
+    "singer": "Michael Bublé",
     "year_first_published": 1970,
     "eu_public_domain_year": null
   },
@@ -474,7 +482,9 @@
     "bpm": 113,
     "composer": "Herbie Hancock",
     "singer": "Jean King",
-    "year_first_published": 1962
+    "year_first_published": 1962,
+    "eu_public_domain_year": null,
+    "info": "Hancock alive → PD omitted"
   },
   "softly": {
     "title": "Softly as in a morning sunrise",
@@ -572,6 +582,7 @@
     "bpm": 60,
     "composer": "Louiguy (Louis Guglielmi)",
     "lyricist": "Édith Piaf, Mack David (English lyrics)",
+    "singer": "Louis Armstrong",
     "year_first_published": 1947,
     "eu_public_domain_year": 2062,
     "info": "File has Mack David's English text (1950); music by Louiguy; PD driven by Mack David (†1993 → 2062); Piaf †1963 → 2034, Louiguy †1991 → 2062"
