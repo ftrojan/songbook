@@ -764,23 +764,48 @@
   "sunday_morning": {
     "title": "Sunday Morning",
     "input_file": "svatba/sunday_morning.txt",
-    "split_lines": [43]
+    "split_lines": [43],
+    "composer": "Lou Reed, John Cale",
+    "lyricist": "Lou Reed",
+    "year_first_published": 1966,
+    "eu_public_domain_year": 2089,
+    "info": "Velvet Underground, single Dec 1966 (album 1967); PD driven by Reed (†2013 → 2089); Cale alive"
   },
   "over_the_rainbow": {
     "title": "Somewhere Over The Rainbow",
-    "input_file": "svatba/over_the_rainbow.txt"
+    "input_file": "svatba/over_the_rainbow.txt",
+    "composer": "Harold Arlen",
+    "lyricist": "E.Y. Harburg",
+    "year_first_published": 1939,
+    "eu_public_domain_year": 2052,
+    "info": "From film The Wizard of Oz (1939); PD driven by Harburg (†1981 → 2052); Arlen †1986 → 2057"
   },
   "wine_and_roses": {
     "title": "The Days Of Wine And Roses",
-    "input_file": "svatba/wine_and_roses.txt"
+    "input_file": "svatba/wine_and_roses.txt",
+    "composer": "Henry Mancini",
+    "lyricist": "Johnny Mercer",
+    "year_first_published": 1962,
+    "eu_public_domain_year": 2065,
+    "info": "From film Days of Wine and Roses (1962); PD driven by Mancini (†1994 → 2065); Mercer †1976 → 2047"
   },
   "blue_bossa": {
     "title": "Blue Bossa",
-    "input_file": "jazz/blue_bossa.txt"
+    "input_file": "jazz/blue_bossa.txt",
+    "composer": "Kenny Dorham",
+    "lyricist": "Joan Cartwright (common sung lyric)",
+    "year_first_published": 1963,
+    "eu_public_domain_year": null,
+    "info": "Music by Dorham (†1972 → melody PD 2043), first on Joe Henderson's Page One (1963); file includes sung lyrics by Joan Cartwright (alive) → whole-song PD omitted"
   },
   "rnr_pro_beethovena": {
     "title": "Rock'n'roll pro Beethovena",
-    "input_file": "svatba/rnr_pro_beethovena.txt"
+    "input_file": "svatba/rnr_pro_beethovena.txt",
+    "composer": "Ivan Hlas",
+    "lyricist": "Ivan Hlas",
+    "year_first_published": 1993,
+    "eu_public_domain_year": null,
+    "info": "Ivan Hlas song, from film Šakalí léta (1993); Hlas alive → PD omitted"
   },
   "kdyz_jsem_ja_byl_tenkrat_kluk": {
     "title": "Když jsem já byl tenkrát kluk",
