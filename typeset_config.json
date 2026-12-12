@@ -53,6 +53,7 @@
     "bpm": 115,
     "composer": "Petr Skoumal",
     "lyricist": "Petr Skoumal",
+    "singer": "Petr Skoumal",
     "year_first_published": 1990,
     "eu_public_domain_year": 2085
   },
@@ -73,6 +74,7 @@
     "split_lines": [38],
     "composer": "Luiz Bonfá",
     "lyricist": "Antônio Maria",
+    "singer": "Anna Saleh",
     "year_first_published": 1959,
     "eu_public_domain_year": 2086,
     "info": "English text: 1963 adaptation \"Carnival\" (G. D. Weiss, H. Peretti, L. Creatore); PD driven by Creatore (†2015)"
@@ -102,6 +104,7 @@
     "input_file": "jazz/destivy_den.txt",
     "composer": "Shelton Brooks",
     "lyricist": "Josef Kainar",
+    "singer": "Zuzana Navarová",
     "year_first_published": 1910,
     "eu_public_domain_year": 2042
   },
@@ -130,6 +133,7 @@
     "bpm": 130,
     "composer": "Saul Chaplin, Sammy Cahn",
     "lyricist": "Josef Kainar",
+    "singer": "Zuzana Navarová",
     "year_first_published": 1936,
     "eu_public_domain_year": 2068
   },
@@ -148,6 +152,7 @@
     "input_file": "orion/praminek_vlasu.txt",
     "composer": "Jiří Suchý",
     "lyricist": "Jiří Suchý",
+    "singer": "Jiří Suchý",
     "year_first_published": 1959,
     "eu_public_domain_year": null
   },
@@ -187,6 +192,7 @@
     "bpm": 130,
     "composer": "Bert Kaempfert",
     "lyricist": "Milt Gabler",
+    "singer": "Michael Buble",
     "year_first_published": 1964,
     "eu_public_domain_year": 2072
   },
@@ -196,6 +202,7 @@
     "bpm": 183,
     "composer": "Jiří Suchý",
     "lyricist": "Jiří Suchý",
+    "singer": "Jiří Suchý",
     "year_first_published": 1964,
     "eu_public_domain_year": null
   },
@@ -224,6 +231,7 @@
     "input_file": "jazz/wonderful_world.txt",
     "composer": "Bob Thiele, George David Weiss",
     "lyricist": "Bob Thiele, George David Weiss",
+    "singer": "Louis Armstrong",
     "year_first_published": 1967,
     "eu_public_domain_year": 2081
   },
