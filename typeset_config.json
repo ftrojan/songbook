@@ -856,23 +856,48 @@
   },
   "bridge": {
     "title": "Bridge Over Troubled Water",
-    "input_file": "svatba/bridge_over_troubled_water.txt"
+    "input_file": "svatba/bridge_over_troubled_water.txt",
+    "composer": "Paul Simon",
+    "lyricist": "Paul Simon",
+    "year_first_published": 1970,
+    "eu_public_domain_year": null,
+    "info": "Simon & Garfunkel album Bridge over Troubled Water (1970); Simon alive → PD omitted"
   },
   "svita": {
     "title": "Svítá",
-    "input_file": "svatba/svita.txt"
+    "input_file": "svatba/svita.txt",
+    "composer": "Jaroslav Ježek",
+    "lyricist": "Jiří Voskovec, Jan Werich",
+    "year_first_published": 1934,
+    "eu_public_domain_year": 2052,
+    "info": "Slowfox/serenáda of the V+W play Kat a blázen (premiere 19 Oct 1934; also dated 1932 as a standalone song); PD driven by Voskovec (†1981 → 2052); Werich †1980 → 2051, Ježek †1942 → 2013"
   },
   "ezop": {
     "title": "Ezop a brabenec",
-    "input_file": "svatba/ezop.txt"
+    "input_file": "svatba/ezop.txt",
+    "composer": "Jaroslav Ježek",
+    "lyricist": "Jiří Voskovec, Jan Werich",
+    "year_first_published": 1931,
+    "eu_public_domain_year": 2052,
+    "info": "First recorded 24 Nov 1931 (sheet music 1932, 'foxtrot o mravencích z filmu Pudr a benzin'); PD driven by Voskovec (†1981 → 2052); Werich †1980 → 2051, Ježek †1942 → 2013"
   },
   "nebe_na_zemi": {
     "title": "Nebe na zemi",
-    "input_file": "svatba/nebe_na_zemi.txt"
+    "input_file": "svatba/nebe_na_zemi.txt",
+    "composer": "Jaroslav Ježek",
+    "lyricist": "Jiří Voskovec, Jan Werich",
+    "year_first_published": 1936,
+    "eu_public_domain_year": 2052,
+    "info": "Foxtrot from the V+W play Nebe na zemi (premiere 23 Sep 1936, Osvobozené divadlo); PD driven by Voskovec (†1981 → 2052); Werich †1980 → 2051, Ježek †1942 → 2013"
   },
   "honky_tonky_blues": {
     "title": "Honky tonky blues",
-    "input_file": "svatba/honky_tonky_blues.txt"
+    "input_file": "svatba/honky_tonky_blues.txt",
+    "composer": "Jiří Šlitr",
+    "lyricist": "Jiří Suchý",
+    "year_first_published": 1964,
+    "eu_public_domain_year": null,
+    "info": "Semafor song, first released 1964; PD driven by Šlitr (†1969 → 2040); Suchý alive → omitted"
   },
   "par_havranich_copanku": {
     "title": "Pár havraních copánků",
