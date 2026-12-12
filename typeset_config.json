@@ -991,25 +991,50 @@
   },
   "mas_chut_majoranky": {
     "title": "Máš chuť majoránky",
-    "input_file": "svatba/mas_chut_majoranky.txt"
+    "input_file": "svatba/mas_chut_majoranky.txt",
+    "composer": "Jiří Vondráček",
+    "lyricist": "Zdeněk Borovec",
+    "year_first_published": 1977,
+    "eu_public_domain_year": 2072,
+    "info": "Karel Zich song (Bratislavská lyra 1977); PD driven by Borovec (†2001 → 2072); Vondráček alive"
   },
   "kavu_si_osladim": {
     "title": "Kávu si osladím",
-    "input_file": "svatba/kavu_si_osladim.txt"
+    "input_file": "svatba/kavu_si_osladim.txt",
+    "composer": "Ladislav Štaidl",
+    "lyricist": "Jiří Štaidl",
+    "year_first_published": 1972,
+    "eu_public_domain_year": null,
+    "info": "Karel Gott song (1972); PD driven by Štaidl (alive); Jiří Štaidl †2020 → 2091 for his text"
   },
   "srouby_do_hlavy": {
     "title": "Šrouby Do Hlavy",
-    "input_file": "svatba/srouby_do_hlavy.txt"
+    "input_file": "svatba/srouby_do_hlavy.txt",
+    "composer": "ORM (Pavel, Petr)",
+    "lyricist": "Jan Fišer",
+    "year_first_published": 1988,
+    "eu_public_domain_year": null,
+    "info": "Lucie's first single 'Pár fíglů' (1988, later 'Šrouby do hlavy' on debut LP 1990); Koller sang; possibly inspired by 'Lonesome Cowboy'; authors alive"
   },
   "amerika": {
     "title": "Amerika (Lucie)",
     "input_file": "svatba/amerika.txt",
-    "bpm": 80
+    "bpm": 80,
+    "composer": "David Koller, Michal Dvořák",
+    "lyricist": "Robert Kodym",
+    "year_first_published": 1994,
+    "eu_public_domain_year": null,
+    "info": "Title song of Kafka's Amerika film (dir. Vladimír Michálek, 1994), on album Černý kočky mokrý žáby; all authors alive"
   },
   "sen": {
     "title": "Sen (Lucie)",
     "input_file": "svatba/sen.txt",
-    "bpm": 95
+    "bpm": 95,
+    "composer": "Ivan Král",
+    "lyricist": "David Koller",
+    "year_first_published": 1994,
+    "eu_public_domain_year": null,
+    "info": "On album Černý kočky mokrý žáby (1994), Lenka Dusilová guest vocals; Kral †2023 → 2094; Koller alive"
   },
   "cesta_muze_byt_cil": {
     "title": "I Cesta Může Být Cíl",
