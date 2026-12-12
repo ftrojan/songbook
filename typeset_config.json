@@ -1087,23 +1087,49 @@
   "caravan": {
     "title": "Caravan",
     "input_file": "jazz/caravan.txt",
-    "bpm": 200
+    "bpm": 200,
+    "composer": "Duke Ellington, Juan Tizol",
+    "lyricist": "Irving Mills (words)",
+    "year_first_published": 1936,
+    "eu_public_domain_year": 2056,
+    "info": "Instrumental file (no lyrics); PD driven by Irving Mills (†1985 → 2056); Tizol †1984 → 2055, Ellington †1974 → 2045"
   },
   "tennessie_waltz": {
     "title": "Tennessie Waltz",
-    "input_file": "svatba/tennessie_waltz.txt"
+    "input_file": "svatba/tennessie_waltz.txt",
+    "composer": "Pee Wee King",
+    "lyricist": "Redd Stewart (English), Czech text unverified",
+    "year_first_published": 1948,
+    "eu_public_domain_year": null,
+    "info": "Czech version of 'Tennessee Waltz' (1946/1948, Patti Page hit 1950); Czech text author unverified (Matuška-era); King †2000 → 2071, Stewart †2013 → 2084"
   },
   "moon_river": {
     "title": "Moon River",
-    "input_file": "svatba/moon_river.txt"
+    "input_file": "svatba/moon_river.txt",
+    "composer": "Henry Mancini",
+    "lyricist": "Johnny Mercer",
+    "year_first_published": 1961,
+    "eu_public_domain_year": 2065,
+    "info": "From film Breakfast at Tiffany's (1961); PD driven by Mancini (†1994 → 2065); Mercer †1976 → 2047"
   },
   "cekej_tise": {
     "title": "Čekej tiše",
-    "input_file": "svatba/cekej_tise.txt"
+    "input_file": "svatba/cekej_tise.txt",
+    "composer": "Joe Allison, Jimmie Allison (He'll Have to Go, 1959)",
+    "lyricist": "Jiří Grossmann (Czech text)",
+    "singer": "Eva Olmerova",
+    "year_first_published": 1966,
+    "eu_public_domain_year": null,
+    "info": "Eva Olmerová's version of Jim Reeves' 'He'll Have to Go' (Joe/Jimmy Allison, 1959, both alive); Czech text by Grossmann (†1971 → 2042 for his text alone)"
   },
   "watchtower": {
     "title": "All Along the Watchtower",
-    "input_file": "svatba/all_along_the_watchtower.txt"
+    "input_file": "svatba/all_along_the_watchtower.txt",
+    "composer": "Bob Dylan",
+    "lyricist": "Bob Dylan",
+    "year_first_published": 1967,
+    "eu_public_domain_year": null,
+    "info": "From album John Wesley Harding (1967); Dylan alive → PD omitted; file is chords only"
   },
   "louda_se": {
     "title": "Loudá se půlměsíc",
