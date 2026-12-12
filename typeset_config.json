@@ -559,31 +559,61 @@
     "title": "Motýl",
     "input_file": "orion/motyl.txt",
     "split_lines": [38, 82],
-    "bpm": 105
+    "bpm": 105,
+    "composer": "Jiří Šlitr",
+    "lyricist": "Jiří Suchý",
+    "year_first_published": 1963,
+    "eu_public_domain_year": 2040,
+    "info": "Semafor duet (recorded 1963); suchý book 'Motýl' 1965; PD driven by Šlitr (†1969 → 2040); Suchý alive"
   },
   "la_vie_en_rose": {
     "title": "La Vie En Rose",
     "input_file": "jazz/la_vie_en_rose.txt",
-    "bpm": 60
+    "bpm": 60,
+    "composer": "Louiguy (Louis Guglielmi)",
+    "lyricist": "Édith Piaf, Mack David (English lyrics)",
+    "year_first_published": 1947,
+    "eu_public_domain_year": 2062,
+    "info": "File has Mack David's English text (1950); music by Louiguy; PD driven by Mack David (†1993 → 2062); Piaf †1963 → 2034, Louiguy †1991 → 2062"
   },
   "slunecnice": {
     "title": "Slunečnice",
     "input_file": "orion/slunecnice.txt",
-    "bpm": 120
+    "bpm": 120,
+    "composer": "Sláva Eman Nováček",
+    "lyricist": "Josef Gruss",
+    "year_first_published": 1941,
+    "eu_public_domain_year": 2050,
+    "info": "From film Hotel Modrá hvězda (premiere 29 Aug 1941), sung by Inka Zemánková; PD driven by Gruss (†1971 → 2050); Nováček †1979 → 2050"
   },
   "to_bude_asi_tim": {
     "title": "To bude asi tím",
-    "input_file": "orion/to_bude_asi_tim.txt"
+    "input_file": "orion/to_bude_asi_tim.txt",
+    "composer": "Wabi Ryvola",
+    "lyricist": "Wabi Ryvola",
+    "year_first_published": 1981,
+    "eu_public_domain_year": 2066,
+    "info": "Hoboes song (Wabi Ryvola, †1995 → 2066); first released on LP Zvláštní znamení touha (1981); Miki Ryvola alive (per 2024 bio)"
   },
   "trochu_v_hlave_mam": {
     "title": "Trochu v hlavě mám (Sweet Sue)",
     "input_file": "jazz/trochu_v_hlave_mam.txt",
-    "bpm": 105
+    "bpm": 105,
+    "composer": "Victor Young",
+    "lyricist": "Josef Kainar (Czech text)",
+    "year_first_published": 1928,
+    "eu_public_domain_year": 2072,
+    "info": "Czech text on 'Sweet Sue, Just You' (Victor Young/Will J. Harris, 1928); PD driven by Kainar (†1971 → 2072); Young †1956 → 2027, Harris †1967 → 2038"
   },
   "trochu_v_hlave_mam_m": {
     "title": "Trochu v hlavě mám (Sweet Sue)",
     "input_file": "jazz/trochu_v_hlave_mam_m.txt",
-    "bpm": 105
+    "bpm": 105,
+    "composer": "Victor Young",
+    "lyricist": "Josef Kainar (Czech text)",
+    "year_first_published": 1928,
+    "eu_public_domain_year": 2072,
+    "info": "Czech text on 'Sweet Sue, Just You' (Victor Young/Will J. Harris, 1928); PD driven by Kainar (†1971 → 2072); Young †1956 → 2027, Harris †1967 → 2038"
   },
   "sklipek": {
     "title": "Sklípek",
