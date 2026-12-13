@@ -722,8 +722,8 @@
     "title": "Karlovi 75",
     "input_file": "mix/karlovi_75.txt",
     "composer": "Taxmen",
-    "lyricist": "Rosta Drkule",
-    "singer": null,
+    "lyricist": "Rosťa Drkule",
+    "singer": "Rosťa Drkule",
     "year_first_published": null,
     "info": "Homemade 75th birthday song for Karel (band's own lyrics on borrowed chords, mentions Harrachov/Waltr engines); no commercial authorship"
   },
@@ -881,7 +881,7 @@
     "input_file": "jazz/blue_bossa.txt",
     "composer": "Kenny Dorham",
     "lyricist": "Joan Cartwright (common sung lyric)",
-    "singer": null,
+    "singer": "Andrea Hopkins",
     "year_first_published": 1963,
     "eu_public_domain_year": null,
     "info": "Music by Dorham (†1972 → melody PD 2043), first on Joe Henderson's Page One (1963); file includes sung lyrics by Joan Cartwright (alive) → whole-song PD omitted"
