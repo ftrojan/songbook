@@ -17,6 +17,7 @@
     "bpm": 118,
     "composer": "Emil Ludvík",
     "lyricist": "Jaroslav Moravec",
+    "singer": "Berenika Kohoutová",
     "year_first_published": 1941,
     "eu_public_domain_year": null,
     "info": "PD driven by Moravec (†1954 → 2025)? — value deliberately left out: name collision (multiple Jaroslav Moravecs, see batch 2 discussion)"
@@ -26,6 +27,7 @@
     "input_file": "orion/pochod_svatych.txt",
     "bpm": 103,
     "composer": "Traditional",
+    "singer": "Louis Armstrong",
     "year_first_published": 1927,
     "eu_public_domain_year": null
   },
@@ -34,6 +36,7 @@
     "input_file": "svatba/kdyz_svati_pochoduji.txt",
     "bpm": 145,
     "composer": "Traditional",
+    "singer": "Louis Armstrong",
     "year_first_published": 1927,
     "eu_public_domain_year": null
   },
@@ -43,6 +46,7 @@
     "bpm": 160,
     "composer": "Gustav Brom",
     "lyricist": "Josef Kainar",
+    "singer": "Milan Směták",
     "year_first_published": 1955,
     "eu_public_domain_year": 2076
   },
@@ -85,6 +89,7 @@
     "split_lines": [38],
     "composer": "Luiz Bonfá",
     "lyricist": "Antônio Maria",
+    "singer": null,
     "year_first_published": 1959,
     "eu_public_domain_year": 2086,
     "info": "English text: 1963 adaptation \"Carnival\" (G. D. Weiss, H. Peretti, L. Creatore); PD driven by Creatore (†2015)"
@@ -95,7 +100,7 @@
     "split_lines": [42],
     "composer": "Antônio Carlos Jobim",
     "lyricist": "Antônio Carlos Jobim",
-    "singer": "Frank Sinatra",
+    "singer": "Andrea Bocelli",
     "year_first_published": 1960,
     "eu_public_domain_year": 2065
   },
@@ -146,6 +151,7 @@
     "bpm": 130,
     "composer": "Saul Chaplin, Sammy Cahn",
     "lyricist": "Josef Kainar",
+    "singer": "Filip Trojan",
     "year_first_published": 1936,
     "eu_public_domain_year": 2068
   },
@@ -165,6 +171,7 @@
     "bpm": 170,
     "composer": "Ivan Mládek",
     "lyricist": "Josef Kainar",
+    "singer": "Ladislav Gerendáš",
     "year_first_published": 1977,
     "eu_public_domain_year": null
   },
@@ -175,6 +182,7 @@
     "bpm": 170,
     "composer": "Ivan Mládek",
     "lyricist": "Josef Kainar",
+    "singer": "Ladislav Gerendáš",
     "year_first_published": 1977,
     "eu_public_domain_year": null
   },
@@ -215,6 +223,7 @@
     "bpm": 140,
     "composer": "Bedřich Nikodém",
     "lyricist": "Vladimír Dvořák",
+    "singer": "Judita Čeřovská",
     "year_first_published": 1962,
     "eu_public_domain_year": 2078
   },
@@ -273,7 +282,7 @@
     "split_lines": [43],
     "composer": "Fabian Andre, Wilbur Schwandt",
     "lyricist": "Gus Kahn",
-    "singer": "Michael Buble",
+    "singer": "Michael Bublé",
     "year_first_published": 1931,
     "eu_public_domain_year": 2069
   },
@@ -324,7 +333,7 @@
     "split_lines": [41],
     "composer": "Eddy Arnold",
     "lyricist": "Cindy Walker",
-    "singer": "Ray Charles",
+    "singer": "Ray Charles, Diana Krall",
     "year_first_published": 1955,
     "eu_public_domain_year": 2077
   },
@@ -355,6 +364,7 @@
     "split_lines": [],
     "composer": "Alfons Jindra",
     "lyricist": "Jaroslav Moravec",
+    "singer": "Rozálie Havelková",
     "year_first_published": 1940,
     "eu_public_domain_year": 2025
   },
@@ -365,6 +375,7 @@
     "bpm": 175,
     "composer": "Milton Ager",
     "lyricist": "Jack Yellen",
+    "singer": "Ladislava Kozderková",
     "year_first_published": 1927,
     "eu_public_domain_year": 2062
   },
@@ -467,7 +478,7 @@
     "split_lines": [],
     "composer": "Jaro Filip",
     "lyricist": "Milan Lasica",
-    "singer": "Hana Hegerova",
+    "singer": "Hana Hegerové",
     "year_first_published": 1982,
     "eu_public_domain_year": 2090
   },
@@ -477,6 +488,7 @@
     "bpm": 170,
     "composer": "Václav Pokorný",
     "lyricist": "Jiří Mládek",
+    "singer": "Světlana Nálepková",
     "year_first_published": 1946,
     "eu_public_domain_year": null
   },
@@ -486,6 +498,7 @@
     "bpm": 170,
     "composer": "Václav Pokorný",
     "lyricist": "Jiří Mládek",
+    "singer": "Josef Sochor",
     "year_first_published": 1946,
     "eu_public_domain_year": null
   },
@@ -504,6 +517,7 @@
     "input_file": "jazz/minor_swing.txt",
     "bpm": 186,
     "composer": "Django Reinhardt, Stéphane Grappelli",
+    "singer": null,
     "year_first_published": 1937,
     "eu_public_domain_year": 2072
   },
@@ -532,7 +546,7 @@
     "bpm": 160,
     "composer": "Isham Jones",
     "lyricist": "Gus Kahn",
-    "singer": "Frank Sinatra",
+    "singer": "Irene Serra",
     "year_first_published": 1924,
     "eu_public_domain_year": 2012
   },
@@ -552,6 +566,7 @@
     "bpm": 95,
     "composer": "Johnny Mandel",
     "lyricist": "Paul Francis Webster",
+    "singer": "Petr Krutský",
     "year_first_published": 1965,
     "eu_public_domain_year":  2091
   },
@@ -570,6 +585,7 @@
     "input_file": "orion/brandejs.txt",
     "composer": "Willie Dixon",
     "lyricist": "Jaroslav Müller",
+    "singer": "Petar Introvič",
     "year_first_published": 1955,
     "eu_public_domain_year": null,
     "info": "Bluesberry's Czech text (1987) on Dixon's \"My Babe\" (1955), itself based on traditional \"This Train\""
@@ -579,6 +595,7 @@
     "input_file": "mix/tabacek.txt",
     "composer": "František Táborský",
     "lyricist": "Pavel Grohman",
+    "singer": "Michal Malátný",
     "year_first_published": 2005,
     "eu_public_domain_year": 2079
   },
@@ -588,6 +605,7 @@
     "split_lines": [37],
     "composer": "Ondřej Soukup",
     "lyricist": "Gabriela Osvaldová",
+    "singer": "Lucie Bílá",
     "year_first_published": 2000,
     "eu_public_domain_year": null
   },
@@ -608,7 +626,7 @@
     "bpm": 105,
     "composer": "Jiří Šlitr",
     "lyricist": "Jiří Suchý",
-    "singer": "Jelínek",
+    "singer": "Jana Malknechtová, Jiří Jelínek",
     "year_first_published": 1963,
     "eu_public_domain_year": 2040,
     "info": "Semafor duet (recorded 1963); suchý book 'Motýl' 1965; PD driven by Šlitr (†1969 → 2040); Suchý alive"
@@ -630,6 +648,7 @@
     "bpm": 120,
     "composer": "Sláva Eman Nováček",
     "lyricist": "Josef Gruss",
+    "singer": "Inka Zemánková",
     "year_first_published": 1941,
     "eu_public_domain_year": 2050,
     "info": "From film Hotel Modrá hvězda (premiere 29 Aug 1941), sung by Inka Zemánková; PD driven by Gruss (†1971 → 2050); Nováček †1979 → 2050"
@@ -650,6 +669,7 @@
     "bpm": 105,
     "composer": "Victor Young",
     "lyricist": "Josef Kainar (Czech text)",
+    "singer": "Kristína Nídlová",
     "year_first_published": 1928,
     "eu_public_domain_year": 2072,
     "info": "Czech text on 'Sweet Sue, Just You' (Victor Young/Will J. Harris, 1928); PD driven by Kainar (†1971 → 2072); Young †1956 → 2027, Harris †1967 → 2038"
@@ -660,6 +680,7 @@
     "bpm": 105,
     "composer": "Victor Young",
     "lyricist": "Josef Kainar (Czech text)",
+    "singer": "Karel Plíhal",
     "year_first_published": 1928,
     "eu_public_domain_year": 2072,
     "info": "Czech text on 'Sweet Sue, Just You' (Victor Young/Will J. Harris, 1928); PD driven by Kainar (†1971 → 2072); Young †1956 → 2027, Harris †1967 → 2038"
@@ -702,6 +723,7 @@
     "input_file": "mix/karlovi_75.txt",
     "composer": "Taxmen",
     "lyricist": "Rosta Drkule",
+    "singer": null,
     "year_first_published": null,
     "info": "Homemade 75th birthday song for Karel (band's own lyrics on borrowed chords, mentions Harrachov/Waltr engines); no commercial authorship"
   },
@@ -732,7 +754,7 @@
     "bpm": 120,
     "composer": "George Gershwin",
     "lyricist": "Ira Gershwin",
-    "singer": "Frank Sinatra",
+    "singer": "Louis Armstrong, Ella Fitzgerald",
     "year_first_published": 1937,
     "eu_public_domain_year": 2054,
     "info": "PD driven by Ira Gershwin (†1983 → 2054); George Gershwin †1937 → 2008"
@@ -764,6 +786,7 @@
     "input_file": "jazz/sweet_georgia_brown.txt",
     "composer": "Ben Bernie, Maceo Pinkard",
     "lyricist": "Kenneth Casey",
+    "singer": null,
     "year_first_published": 1925,
     "eu_public_domain_year": 2036,
     "info": "File is instrumental (chords only); whole-song PD driven by Casey (†1965 → 2036); Pinkard †1962 → 2033, Bernie †1943 → 2014",
@@ -775,7 +798,7 @@
     "bpm": 112,
     "composer": "Jimmy McHugh",
     "lyricist": "Dorothy Fields",
-    "singer": "Frank Sinatra",
+    "singer": "Rod Stewart",
     "year_first_published": 1930,
     "eu_public_domain_year": 2045,
     "info": "From Broadway revue Lew Leslie's International Revue (1930); PD driven by Fields (†1974 → 2045); McHugh †1969 → 2040"
@@ -785,6 +808,7 @@
     "input_file": "svatba/mile.txt",
     "composer": "Bob Dylan (Blowin' in the Wind, 1963)",
     "lyricist": "Ivo Fischer (Czech text)",
+    "singer": "Waldemar Matuška",
     "year_first_published": 1968,
     "eu_public_domain_year": null,
     "info": "Czech version of Dylan's 'Blowin' in the Wind' (1963), sung by Waldemar Matuška 1968; whole-song PD driven by Dylan (alive) → omitted; Fischer †1990 → 2061 for his text"
@@ -857,6 +881,7 @@
     "input_file": "jazz/blue_bossa.txt",
     "composer": "Kenny Dorham",
     "lyricist": "Joan Cartwright (common sung lyric)",
+    "singer": null,
     "year_first_published": 1963,
     "eu_public_domain_year": null,
     "info": "Music by Dorham (†1972 → melody PD 2043), first on Joe Henderson's Page One (1963); file includes sung lyrics by Joan Cartwright (alive) → whole-song PD omitted"
@@ -947,6 +972,7 @@
     "input_file": "svatba/ezop.txt",
     "composer": "Jaroslav Ježek",
     "lyricist": "Jiří Voskovec, Jan Werich",
+    "singer": "Jan Werich",
     "year_first_published": 1931,
     "eu_public_domain_year": 2052,
     "info": "First recorded 24 Nov 1931 (sheet music 1932, 'foxtrot o mravencích z filmu Pudr a benzin'); PD driven by Voskovec (†1981 → 2052); Werich †1980 → 2051, Ježek †1942 → 2013"
@@ -956,6 +982,7 @@
     "input_file": "svatba/nebe_na_zemi.txt",
     "composer": "Jaroslav Ježek",
     "lyricist": "Jiří Voskovec, Jan Werich",
+    "singer": "Bolek Polívka",
     "year_first_published": 1936,
     "eu_public_domain_year": 2052,
     "info": "Foxtrot from the V+W play Nebe na zemi (premiere 23 Sep 1936, Osvobozené divadlo); PD driven by Voskovec (†1981 → 2052); Werich †1980 → 2051, Ježek †1942 → 2013"
@@ -1045,6 +1072,7 @@
     "input_file": "svatba/mezi_horami.txt",
     "composer": "Traditional",
     "lyricist": "Traditional",
+    "singer": "František Černý",
     "year_first_published": null,
     "eu_public_domain_year": null,
     "info": "Slovak/Moravian folk murder ballad ('zabili Janka'); known via Čechomor's Mezi horami (1996) and film Rok ďábla (2002)"
@@ -1054,6 +1082,7 @@
     "input_file": "svatba/tota_helpa.txt",
     "composer": "Traditional",
     "lyricist": "Traditional",
+    "singer": "Hana Hegerová",
     "year_first_published": null,
     "eu_public_domain_year": null,
     "info": "Slovak folk song from Heľpa (Horehronie region)"
@@ -1063,6 +1092,7 @@
     "input_file": "svatba/pada_pada_rosenka.txt",
     "composer": "Traditional",
     "lyricist": "Traditional",
+    "singer": "Jožka Šmukař",
     "year_first_published": null,
     "eu_public_domain_year": null,
     "info": "Slovak/Moravian folk song ('Ej, padá, padá rosenka'); also known via Blue Effect's rock version Ej, padá, padá rosenka (Svitanie, 1977)"
@@ -1125,7 +1155,7 @@
     "bpm": 95,
     "composer": "Oldřich Janota",
     "lyricist": "Oldřich Janota",
-    "singer": "Fiala",
+    "singer": "Petr Fiala",
     "year_first_published": 1995,
     "eu_public_domain_year": null,
     "info": "Mňága & Žďorp's cover of Janota's 'Zrychlený vlak' (written as reaction to Anticharta signing; on Mňága's Ryzí zlato 1995); Janota †2024 → 2095; Fiala alive"
@@ -1145,6 +1175,7 @@
     "input_file": "svatba/memphis_blues_again.txt",
     "composer": "Bob Dylan",
     "lyricist": "Bob Dylan",
+    "singer": "Bob Dylan",
     "year_first_published": 1966,
     "eu_public_domain_year": null,
     "info": "'Stuck Inside of Mobile with the Memphis Blues Again', album Blonde on Blonde (1966); Dylan alive → PD omitted"
@@ -1187,6 +1218,7 @@
     "input_file": "svatba/tennessie_waltz.txt",
     "composer": "Pee Wee King",
     "lyricist": "Redd Stewart (English), Czech text unverified",
+    "singer": "Miroslav Leicht",
     "year_first_published": 1948,
     "eu_public_domain_year": null,
     "info": "Czech version of 'Tennessee Waltz' (1946/1948, Patti Page hit 1950); Czech text author unverified (Matuška-era); King †2000 → 2071, Stewart †2013 → 2084"
@@ -1238,6 +1270,7 @@
     "source": "https://www.petrvacl.cz/zpevnik/ps.php?id=1407&ak=1&tn=Db",
     "composer": "Ben Bernie, Maceo Pinkard (Sweet Georgia Brown, 1925)",
     "lyricist": "Kenneth Casey (English), Czech text unverified",
+    "singer": "Filip Trojan, Petr Resch",
     "year_first_published": 1925,
     "eu_public_domain_year": null,
     "info": "Czech text 'Jó Jiřina' on Sweet Georgia Brown changes (original per Petr Václ: 'Original Indigo'); melody PD via Casey †1965 → 2036; Czech text author unknown → omitted"
