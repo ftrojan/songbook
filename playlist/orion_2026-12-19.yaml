@@ -49,14 +49,17 @@ songs:
   - name: vsichni_tancovat_jdou
     key: C
     note: Zpěv Filip
-  - name: po_desti
-    key: C
+  - name: rytmus_v_patach
+    key: Am
     note: Martina
   - name: end
-  - name: hic
-    key: B
+  - name: pulnocni
+    key: C
     note: Zpěv Filip
-  - name: pochod_svatych
-    key: F
-    note: Zpěv Filip + sbor
+  - name: motlitba
+    key: C
+    note: Zpěv Filip
+  - name: v_jeslich_dite_spinka
+    key: D
+    note: Martina
   - name: bim_bam

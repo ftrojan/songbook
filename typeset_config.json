@@ -1324,5 +1324,15 @@
     "year_first_published": 1976,
     "eu_public_domain_year": null,
     "info": "Banjo Band; featured in the 1976 TV program of the same name; both authors alive → PD omitted"
+  },
+  "feeling_good": {
+    "title": "Feeling Good",
+    "input_file": "jazz/feeling_good.txt",
+    "composer": "Anthony Newley, Leslie Bricusse",
+    "lyricist": "Leslie Bricusse",
+    "singer": "Michael Bublé, Nina Simone",
+    "year_first_published": 1964,
+    "eu_public_domain_year": 2092,
+    "info": "From musical The Roar of the Greasepaint – The Smell of the Crowd (1964, first sung by Cy Grant); Nina Simone's 1965 version is the iconic one, Bublé's 2005 (It's Time) popularized it; PD driven by Bricusse (†2021 → 2092); Newley †1999 → 2070"
   }
 }
